@@ -12,6 +12,7 @@ Too make sure that the minecraft server could run atleast minecraft versions bet
 The Cortex M55 will be used for terrain and biome and Entity and Player physics. the Neochrome GPU will be used for lighting or be used to make and render minimap which can be broadcast over wifi as well separately from the server but I don't think I will do this. The MCU also includes hardware cryptography accelerators which I can also optionally use for Full Mojang online support as well as world seed and Loot RNG. The Neural accelerator will be used for Mob AI and pathfinding and can also be used to make a anticheat which runs on the server (or so gemini tells me).
 
 Here's a random picture of the datasheet:
+
 <img width="302" height="820" alt="image" src="https://github.com/user-attachments/assets/ed7155b8-bbfd-4bf6-be05-2920eba93d1d" />
 
 # Designed the power, USB, Boot and Reset circuits
@@ -24,5 +25,6 @@ This took me 3 hours to do because the STM32 datasheet is very hard to understan
 I also designed USB, Boot and reset circuits which took me an hour and were MUCH easier to understand and complete. Now that the basic power circuits are complete, I can move onto the interesting part where i design the ciruits which are actually required by the project.
 
 Here are a few images to show what I designed:
+
 <img width="627" height="278" alt="image" src="https://github.com/user-attachments/assets/032e0fa4-c82e-40a2-a4a4-5737f37f8542" />
 <img width="472" height="205" alt="image" src="https://github.com/user-attachments/assets/f4038c5c-e201-4274-9304-e19eaa7e65ec" />
