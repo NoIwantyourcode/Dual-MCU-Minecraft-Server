@@ -1,2 +1,28 @@
-# Dual-MCU-Minecraft-Server
-A Minecraft server which uses TWO microcontrollers
+# Journal
+**Total time Spent: 6 hours**
+
+# Chose the MCU and did research on how to implement it
+**Date: 20/12/2026**
+**Time: 3 hours**
+
+Before I started this project, I tried to find out if this was evern possible, I knew that people have gotten a Minecraft server to run on one microcontroller but has anyone been able ro run minecraft on 2, let alone two really, really powerful MCUs. After abour an hour of research, I found out that it is definetly possible to run a minecraft server on 2 MCU's while making sure that both MCUs are being used to their full capability.
+
+Too make sure that the minecraft server could run atleast minecraft versions between 1.12 - 1.16+, I chose two of the most powerful microcontrollers to work together in Tandem, this is the STM32N657. I chose the STM32N657 as it has a dedicated Neochrome GPU, The 600 GOP Neural-ART accelerator and the gloriously powerful Cortex M55 Helium clocked at a powerful 800Mhz.
+
+The Cortex M55 will be used for terrain and biome and Entity and Player physics. the Neochrome GPU will be used for lighting or be used to make and render minimap which can be broadcast over wifi as well separately from the server but I don't think I will do this. The MCU also includes hardware cryptography accelerators which I can also optionally use for Full Mojang online support as well as world seed and Loot RNG. The Neural accelerator will be used for Mob AI and pathfinding and can also be used to make a anticheat which runs on the server (or so gemini tells me).
+
+Here's a random picture of the datasheet:
+<img width="302" height="820" alt="image" src="https://github.com/user-attachments/assets/ed7155b8-bbfd-4bf6-be05-2920eba93d1d" />
+
+# Designed the power, USB, Boot and Reset circuits
+**Date: 20/12/2026**
+**Time: 3 hours**
+
+As the title suggests, I designed the power, USB, boot and reset circuits for the first MCU, This took me 3 hours to do, Now, Why did this take 3 hours to do?.
+This took me 3 hours to do because the STM32 datasheet is very hard to understand and took me a few hours of back and forth with AI to get to understand it completely and how some pins require 3.3v while others require 1.8v and a few require 0.8-0.9v. It took me a while to sort that out and get it to work.
+
+I also designed USB, Boot and reset circuits which took me an hour and were MUCH easier to understand and complete. Now that the basic power circuits are complete, I can move onto the interesting part where i design the ciruits which are actually required by the project.
+
+Here are a few images to show what I designed:
+<img width="627" height="278" alt="image" src="https://github.com/user-attachments/assets/032e0fa4-c82e-40a2-a4a4-5737f37f8542" />
+<img width="472" height="205" alt="image" src="https://github.com/user-attachments/assets/f4038c5c-e201-4274-9304-e19eaa7e65ec" />
