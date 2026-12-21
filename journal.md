@@ -1,5 +1,5 @@
 # Journal
-**Total time Spent: 6 hours**
+**Total time Spent: 10 hours**
 
 # Chose the MCU and did research on how to implement it
 **Date: 20/12/2026**
@@ -28,3 +28,24 @@ Here are a few images to show what I designed:
 
 <img width="627" height="278" alt="image" src="https://github.com/user-attachments/assets/032e0fa4-c82e-40a2-a4a4-5737f37f8542" />
 <img width="472" height="205" alt="image" src="https://github.com/user-attachments/assets/f4038c5c-e201-4274-9304-e19eaa7e65ec" />
+
+# Designed the rest of MCU A and MCU B
+**Date: 21/12/2026**
+**Time: 4 hours**
+
+I finished designing all of MCU A, IS added Flash, PSRAM and the intermcu link which both MCU A and B will use to talk to each other
+This took me an extra 3 hours to do because the datasheet for the PSRAM and NOR Flash is very annoying and difficult to read, if it was easy to read I might have been able to complete the task in like an hour, But the more you get exposed to these datasheets, the better you get at reading them (atleast I hope) so it should get easier to read them very soon.
+
+I decided to use the MT25QU series of flash storage and the APS6040 for PSRAM chips. 
+
+Here are a few images of the circuit:
+
+<img width="462" height="237" alt="image" src="https://github.com/user-attachments/assets/64eb870b-6002-4ab0-abcd-5cf330e50338" />
+
+And here is an image of the rest of MCU A
+
+<img width="292" height="496" alt="image" src="https://github.com/user-attachments/assets/a3d959f7-fcc3-4484-a823-e0a7774bbb79" />
+
+I then copy and pasted MCU A to make MCU B before changing a few of the net names to make sure that they won't fight, both MCUs will have separate PSRAM and Storage, Heres an image of MCU B
+
+<img width="400" height="553" alt="image" src="https://github.com/user-attachments/assets/f6831814-ccaa-416c-84e7-6cc7458fcc8d" />
