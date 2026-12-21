@@ -1,5 +1,5 @@
 # Journal
-**Total time Spent: 10 hours**
+**Total time Spent: 14 hours**
 
 # Chose the MCU and did research on how to implement it
 **Date: 20/12/2026**
@@ -49,3 +49,30 @@ And here is an image of the rest of MCU A
 I then copy and pasted MCU A to make MCU B before changing a few of the net names to make sure that they won't fight, both MCUs will have separate PSRAM and Storage, Heres an image of MCU B
 
 <img width="400" height="553" alt="image" src="https://github.com/user-attachments/assets/f6831814-ccaa-416c-84e7-6cc7458fcc8d" />
+
+# Designed the rest of the circuit
+**Date: 21/12/2026**
+**Time: 4 hours**
+
+I fully designed the circuit!
+
+I can now move onto PCB routing!
+
+Firstly, I added 2 USB ports with each port being connected to one STM32 chip however only one is connected to the buck converters and can supply power, here's a picture:
+
+<img width="565" height="727" alt="image" src="https://github.com/user-attachments/assets/ec7bbbc4-5814-420a-b826-0ec3761af374" />
+
+I added 2 Buck converters to convert +5V from USB to +3.3V and +1.8V, I decided to use 2 TPS62823DLC buck converters. Here's an picture:
+
+<img width="472" height="462" alt="image" src="https://github.com/user-attachments/assets/40d5718d-6273-4582-8767-cbd4d08dbbd2" />
+
+I also added an ESP32-C6-MINI-1 coprocesser which will handle all wifi and bluetooth for the board to help players access the server. Here's a picture:
+
+<img width="562" height="418" alt="image" src="https://github.com/user-attachments/assets/2f9a1925-8313-4660-bed1-ccacbc4b8959" />
+
+Lastly, I added 2 10-pin SWD headers for programming the ESP32. Here's a picture:
+
+<img width="462" height="601" alt="image" src="https://github.com/user-attachments/assets/608bb9ed-ecd6-494d-a680-44e97a469bfe" />
+
+Now, why did this take me 4 hours?
+You see, the answer is very simple, Its always those damn datasheets, they are so confusing sometimes, especially those texas instruement ones.
