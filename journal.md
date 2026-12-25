@@ -1,5 +1,5 @@
 # Journal
-**Total time Spent: 14 hours**
+**Total time Spent: 18 hours**
 
 # Chose the MCU and did research on how to implement it
 **Date: 20/12/2026**
