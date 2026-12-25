@@ -76,3 +76,14 @@ Lastly, I added 2 10-pin SWD headers for programming the ESP32. Here's a picture
 
 Now, why did this take me 4 hours?
 You see, the answer is very simple, Its always those damn datasheets, they are so confusing sometimes, especially those texas instruement ones.
+
+# Started routing the board
+**Date: 25/12/2026**
+**Time: 4 hours**
+
+First of all, Merry christmas to those who are reading this journal (late or not)
+
+Today after spending 4 hours of continously routing, rerouting and trying to place caps between BGA balls, I successfully added all the decoupling capacitors to the 2 MCUs, from here my next steps are to complete the MCU link before going and completing the rest of the circuits, here is an image of the fully completed capacitor layout:
+
+<img width="462" height="266" alt="image" src="https://github.com/user-attachments/assets/d932f73b-a186-4570-a5ed-daea0e9e5cfd" />
+
