@@ -1,5 +1,5 @@
 # Journal
-**Total time Spent: 22 hours**
+**Total time Spent: 24 hours**
 
 # Chose the MCU and did research on how to implement it
 **Date: 20/12/2026**
@@ -128,3 +128,14 @@ and the 3D model:
 
 <img width="932" height="637" alt="image" src="https://github.com/user-attachments/assets/6754f970-3cd2-4cec-91be-cdfffb42bbf0" />
 
+# Code
+**Date: 28/12/2026**
+**Time: 2 hour**
+
+Using the firmware for bareiron (linked here [](https://github.com/p2r3/bareiron)), I was able to make firmware for the board. However, this firmware was originally designed to run on a single ESP32, Not 2 microcontrollers at once and definetly not 2 STM32s at once where the broadcasting is being handled by a ESP32. Which is why using some AI, I modified the code to allow me to run the server using both MCUswith both using the PSRAM and the QSPI flash memory.
+
+I chose to use Bareiron as it would allow me to run minecraft 1.21.8 on the MCUs and already had a good framework for me to build off and make firmware more specifically suited for this
+
+here is a picture of the bareiron repository which shows why I used it:
+
+<img width="1090" height="531" alt="image" src="https://github.com/user-attachments/assets/35a407be-44e7-4118-9db7-2f83d3e9d1ed" />
