@@ -1,5 +1,5 @@
 # Journal
-**Total time Spent: 18 hours**
+**Total time Spent: 21 hours**
 
 # Chose the MCU and did research on how to implement it
 **Date: 20/12/2026**
@@ -81,9 +81,33 @@ You see, the answer is very simple, Its always those damn datasheets, they are s
 **Date: 25/12/2026**
 **Time: 4 hours**
 
-First of all, Merry christmas to those who are reading this journal (late or not)
+First of all, Merry christmas and a happy new year to those who are reading this journal (late or not)
 
 Today after spending 4 hours of continously routing, rerouting and trying to place caps between BGA balls, I successfully added all the decoupling capacitors to the 2 MCUs, from here my next steps are to complete the MCU link before going and completing the rest of the circuits, here is an image of the fully completed capacitor layout:
 
 <img width="462" height="266" alt="image" src="https://github.com/user-attachments/assets/d932f73b-a186-4570-a5ed-daea0e9e5cfd" />
 
+# Added USB, power and finished inter-MCU link
+**Date: 27/12/2026**
+**Time: 1.5 hours**
+
+I completely added USB and power circuits to make sure that the whole board has power and can communicate through USB. There are two USB ports on this board, one for each MCU so they can be pogrammed individually, However only one of the USB ports can be used for data
+
+Here is an image of the power circuit + MCU:
+
+<img width="622" height="347" alt="image" src="https://github.com/user-attachments/assets/5d864415-9920-4242-876f-dc730f263413" />
+
+After finishing the power cicuits I also went back and finished the MCU link, this was difficult as I hads to make sure that it is length tuned, they should all the about the same length
+here is a picture of both MCUs with the link:
+
+<img width="451" height="237" alt="image" src="https://github.com/user-attachments/assets/332851b1-c764-4863-b242-8e0915a83cd0" />
+
+# Added Flash storage, PSRAM and the crystal oscillator
+**Date: 27/12/2026**
+**Time: 1.5 hours**
+
+I added all the flash storage and PSRAM the chip requires to function, The added flash storage and PSRAM will allow the chip to hold and access more data at once allowing for better server performance. here is a picture of the crystal oscillator:
+
+<img width="812" height="321" alt="image" src="https://github.com/user-attachments/assets/bff94b89-4dbf-4ad4-a4d1-ac4b18743795" />
+
+I also added 2 crystal oscillators, one for each MCU, they will allow for precise timing
