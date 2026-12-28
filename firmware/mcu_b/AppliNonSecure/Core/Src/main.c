@@ -48,7 +48,8 @@
 /* Private function prototypes -----------------------------------------------*/
 static void MX_GPIO_Init(void);
 /* USER CODE BEGIN PFP */
-
+extern void app_mcu_b_init(void);
+extern void app_mcu_b_loop(void);
 /* USER CODE END PFP */
 
 /* Private user code ---------------------------------------------------------*/
@@ -81,7 +82,7 @@ int main(void)
   /* Initialize all configured peripherals */
   MX_GPIO_Init();
   /* USER CODE BEGIN 2 */
-
+  app_mcu_b_init();
   /* USER CODE END 2 */
 
   /* Infinite loop */
@@ -91,6 +92,7 @@ int main(void)
     /* USER CODE END WHILE */
 
     /* USER CODE BEGIN 3 */
+    app_mcu_b_loop();
   }
   /* USER CODE END 3 */
 }

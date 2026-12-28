@@ -15,19 +15,21 @@ extern "C" {
  * 1. Inter-MCU Parallel Bus Protocol (U1 <-> U4)
  * ========================================================================== */
 #define IPC_MAGIC            0xB18C /* bareiron-1.21.8 dual-MCU tag */
-#define IPC_MAX_PAYLOAD      4096U
+#define IPC_MAX_PAYLOAD      4128U  /* Fits flag byte + bareiron chunk_section[4096] */
 
 typedef enum {
-    IPC_CMD_PING        = 0x01,
-    IPC_CMD_PONG        = 0x02,
-    IPC_CMD_GEN_CHUNK   = 0x10, /* req: ipc_chunk_req_t -> rsp: ipc_chunk_rsp_hdr_t + data */
-    IPC_CMD_CHUNK_DATA  = 0x11,
-    IPC_CMD_SET_BLOCK   = 0x20, /* req: ipc_block_set_t -> rsp: ACK */
-    IPC_CMD_GET_BLOCK   = 0x21, /* req: ipc_block_get_t -> rsp: ipc_block_val_t */
-    IPC_CMD_BLOCK_VAL   = 0x22,
-    IPC_CMD_FLUSH_WORLD = 0x30,
-    IPC_CMD_ACK         = 0x7E,
-    IPC_CMD_ERR         = 0x7F,
+    IPC_CMD_PING          = 0x01,
+    IPC_CMD_PONG          = 0x02,
+    IPC_CMD_GEN_CHUNK     = 0x10, /* req: ipc_chunk_req_t -> rsp: ipc_chunk_rsp_hdr_t + data */
+    IPC_CMD_CHUNK_DATA    = 0x11,
+    IPC_CMD_BUILD_SECTION = 0x12, /* req: cx,cy,cz,seed -> rsp: flag byte + chunk_section[4096] */
+    IPC_CMD_SECTION_DATA  = 0x13,
+    IPC_CMD_SET_BLOCK     = 0x20, /* req: ipc_block_set_t -> rsp: ACK */
+    IPC_CMD_GET_BLOCK     = 0x21, /* req: ipc_block_get_t -> rsp: ipc_block_val_t */
+    IPC_CMD_BLOCK_VAL     = 0x22,
+    IPC_CMD_FLUSH_WORLD   = 0x30,
+    IPC_CMD_ACK           = 0x7E,
+    IPC_CMD_ERR           = 0x7F,
 } ipc_cmd_t;
 
 typedef struct __attribute__((packed)) {

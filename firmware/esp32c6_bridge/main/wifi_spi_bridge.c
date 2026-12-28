@@ -25,8 +25,8 @@
 #include "../../common/ipc_protocol.h"
 #include "../../common/board_pins.h"
 
-#define WIFI_SSID       "YOUR_WIFI_SSID"
-#define WIFI_PASS       "YOUR_WIFI_PASSWORD"
+#define WIFI_SSID       "abcdefg"
+#define WIFI_PASS       "12345678"
 #define MC_TCP_PORT     25565
 
 static const char *TAG = "c6_bridge";
