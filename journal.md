@@ -1,5 +1,5 @@
 # Journal
-**Total time Spent: 21 hours**
+**Total time Spent: 22 hours**
 
 # Chose the MCU and did research on how to implement it
 **Date: 20/12/2026**
@@ -111,3 +111,20 @@ I added all the flash storage and PSRAM the chip requires to function, The added
 <img width="812" height="321" alt="image" src="https://github.com/user-attachments/assets/bff94b89-4dbf-4ad4-a4d1-ac4b18743795" />
 
 I also added 2 crystal oscillators, one for each MCU, they will allow for precise timing
+
+# finished the board and fixed all DRC errors
+**Date: 28/12/2026**
+**Time: 1 hours**
+
+I fully finished the board by adding filled zones to clear out the remaining unconnected +3.3v, +1V8 and GND nets, I then ran DRC and got nearly a 100+ errors at first, However after taking 15 minutes to look the errors I was able to fix half of them, the remaining 30 minutes were used to fix the other half as they were much trickier and harder to fix
+
+This board is now complete and ready to be fabricated, I only have to build firmware and add the BOM and other elements before submitting
+
+here is a picture of the completed board:
+
+<img width="983" height="678" alt="image" src="https://github.com/user-attachments/assets/c36529e0-22ea-46f7-be7c-12eeba70a09e" />
+
+and the 3D model:
+
+<img width="932" height="637" alt="image" src="https://github.com/user-attachments/assets/6754f970-3cd2-4cec-91be-cdfffb42bbf0" />
+
