@@ -78,10 +78,6 @@
       ],
       "drc_exclusions": [
         [
-          "missing_footprint|0|0|00000000-0000-0000-0000-000000000000|00000000-0000-0000-0000-000000000000",
-          ""
-        ],
-        [
           "shorting_items|162540000|23070000|b5909e0d-10ef-428b-bf97-33d6327090c3|69bc1463-64f1-4ff5-8b68-67eb43f5e63c",
           ""
         ],
@@ -183,7 +179,7 @@
         "min_track_width": 0.09,
         "min_via_annular_width": 0.1,
         "min_via_diameter": 0.25,
-        "solder_mask_to_copper_clearance": 0.0,
+        "solder_mask_to_copper_clearance": 0.005,
         "use_height_for_length_calcs": true
       },
       "teardrop_options": [
