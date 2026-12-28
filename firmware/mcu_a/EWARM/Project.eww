@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<workspace>
+  <project>
+    <path>$WS_DIR$\AppliNonSecure\mcu_a_AppliNonSecure.ewp</path>
+  </project><project>
+    <path>$WS_DIR$\FSBL\mcu_a_FSBL.ewp</path>
+  </project><project>
+    <path>$WS_DIR$\AppliSecure\mcu_a_AppliSecure.ewp</path>
+  </project>
+  <batchBuild />
+</workspace>
