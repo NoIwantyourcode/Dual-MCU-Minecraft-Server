@@ -66,3 +66,17 @@ uint8_t remote_get_block_at(int x, int y, int z) {
     const ipc_block_val_t *v = (const ipc_block_val_t *)g_world_rx;
     return (uint8_t)(v->block_state_id & 0xFFU);
 }
+
+#ifdef STM32_DUAL_MCU
+#include "globals.h"
+
+/* Satisfies bareiron/include/worldgen.h on MCU A (U1) by proxying over the
+ * 16-bit parallel bus to MCU B (U4). */
+uint8_t buildChunkSection(int cx, int cy, int cz) {
+    return remote_build_chunk_section(cx, cy, cz, world_seed);
+}
+
+uint8_t getBlockAt(int x, int y, int z) {
+    return remote_get_block_at(x, y, z);
+}
+#endif

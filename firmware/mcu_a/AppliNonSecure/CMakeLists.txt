@@ -45,7 +45,7 @@ set(CMAKE_CXX_COMPILER_FORCED "true")
 
 # Add project symbols (macros)
 target_compile_definitions(${CMAKE_PROJECT_NAME} PRIVATE
-    # Add user defined symbols
+    STM32_DUAL_MCU=1
 )
 
 # Enable CMake support for ASM and C languages
@@ -54,6 +54,7 @@ enable_language(C ASM)
 # Add include paths
 target_include_directories(${CMAKE_PROJECT_NAME} PRIVATE
     ../../common
+    ../../third_party/bareiron/include
 )
 
 # Add sources to executable
@@ -62,6 +63,15 @@ target_sources(${CMAKE_PROJECT_NAME} PRIVATE
     Core/Src/bareiron_bridge_port.c
     Core/Src/bareiron_world_proxy.c
     ../../common/parallel_bus.c
+    ../../common/ext_mem.c
+    ../../third_party/bareiron/src/crafting.c
+    ../../third_party/bareiron/src/globals.c
+    ../../third_party/bareiron/src/packets.c
+    ../../third_party/bareiron/src/procedures.c
+    ../../third_party/bareiron/src/serialize.c
+    ../../third_party/bareiron/src/structures.c
+    ../../third_party/bareiron/src/tools.c
+    ../../third_party/bareiron/src/varnum.c
 )
 
 # Link directories setup

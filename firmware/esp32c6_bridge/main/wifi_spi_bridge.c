@@ -25,12 +25,18 @@
 #include "../../common/ipc_protocol.h"
 #include "../../common/board_pins.h"
 
-#define WIFI_SSID       "abcdefg"
-#define WIFI_PASS       "12345678"
+#if __has_include("wifi_credentials.h")
+  #include "wifi_credentials.h"
+#else
+  #define WIFI_SSID "YOUR_WIFI_SSID"
+  #define WIFI_PASS "YOUR_WIFI_PASSWORD"
+#endif
 #define MC_TCP_PORT     25565
 
 static const char *TAG = "c6_bridge";
 static int g_clients[BRIDGE_MAX_CLIENTS] = { -1, -1, -1, -1 };
+static volatile uint8_t s_wifi_stat_pending = 0;
+static uint8_t s_wifi_stat_payload[5] = { 0, 0, 0, 0, 0 };
 
 WORD_ALIGNED_ATTR static uint8_t s_spi_tx[sizeof(bridge_hdr_t) + BRIDGE_MAX_FRAME];
 WORD_ALIGNED_ATTR static uint8_t s_spi_rx[sizeof(bridge_hdr_t) + BRIDGE_MAX_FRAME];
@@ -44,6 +50,22 @@ static void clr_handshake_cb(spi_slave_transaction_t *t) {
     gpio_set_level(C6_GPIO_HANDSHAKE, 0);
 }
 
+static void wifi_event_handler(void *arg, esp_event_base_t base, int32_t id, void *data) {
+    (void)arg;
+    if (base == WIFI_EVENT && id == WIFI_EVENT_STA_DISCONNECTED) {
+        s_wifi_stat_payload[0] = 0;
+        memset(&s_wifi_stat_payload[1], 0, 4);
+        s_wifi_stat_pending = 1;
+        esp_wifi_connect();
+    } else if (base == IP_EVENT && id == IP_EVENT_STA_GOT_IP) {
+        const ip_event_got_ip_t *ev = (const ip_event_got_ip_t *)data;
+        s_wifi_stat_payload[0] = 1;
+        memcpy(&s_wifi_stat_payload[1], &ev->ip_info.ip.addr, 4);
+        s_wifi_stat_pending = 1;
+        ESP_LOGI(TAG, "Got IP: " IPSTR, IP2STR(&ev->ip_info.ip));
+    }
+}
+
 static void wifi_init_sta(void) {
     ESP_ERROR_CHECK(esp_netif_init());
     ESP_ERROR_CHECK(esp_event_loop_create_default());
@@ -51,6 +73,9 @@ static void wifi_init_sta(void) {
 
     wifi_init_config_t cfg = WIFI_INIT_CONFIG_DEFAULT();
     ESP_ERROR_CHECK(esp_wifi_init(&cfg));
+
+    ESP_ERROR_CHECK(esp_event_handler_register(WIFI_EVENT, ESP_EVENT_ANY_ID, &wifi_event_handler, NULL));
+    ESP_ERROR_CHECK(esp_event_handler_register(IP_EVENT, IP_EVENT_STA_GOT_IP, &wifi_event_handler, NULL));
 
     wifi_config_t wcfg = { 0 };
     strncpy((char *)wcfg.sta.ssid, WIFI_SSID, sizeof(wcfg.sta.ssid) - 1);
@@ -173,6 +198,11 @@ static void tcp_server_task(void *arg) {
                 bridge_xfer_once(BRIDGE_MSG_CONN_CLOSE, (uint8_t)i, NULL, 0);
                 forwarded = true;
             }
+        }
+        if (s_wifi_stat_pending) {
+            s_wifi_stat_pending = 0;
+            bridge_xfer_once(BRIDGE_MSG_WIFI_STAT, 0, s_wifi_stat_payload, sizeof(s_wifi_stat_payload));
+            forwarded = true;
         }
         if (!forwarded) {
             bridge_xfer_once(BRIDGE_MSG_NOP, 0, NULL, 0);

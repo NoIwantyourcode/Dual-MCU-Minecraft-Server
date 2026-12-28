@@ -59,6 +59,9 @@ static void esp_bridge_reset(void) {
     HAL_Delay(250);
 }
 
+static uint8_t g_wifi_connected = 0;
+static uint8_t g_wifi_ip[4] = {0, 0, 0, 0};
+
 static void handle_bridge_rx(const uint8_t *buf) {
     const bridge_hdr_t *rh = (const bridge_hdr_t *)buf;
     if (rh->sync != BRIDGE_SYNC_BYTE || rh->len > BRIDGE_MAX_FRAME) {
@@ -70,6 +73,9 @@ static void handle_bridge_rx(const uint8_t *buf) {
         bareiron_on_tcp_close(rh->conn_id);
     } else if (rh->type == BRIDGE_MSG_TCP_DATA && rh->len > 0) {
         bareiron_on_tcp_data(rh->conn_id, buf + sizeof(*rh), rh->len);
+    } else if (rh->type == BRIDGE_MSG_WIFI_STAT && rh->len >= 5U) {
+        g_wifi_connected = buf[sizeof(*rh)];
+        memcpy(g_wifi_ip, buf + sizeof(*rh) + 1U, 4U);
     }
 }
 
@@ -102,7 +108,7 @@ bool bridge_send_tcp(uint8_t conn_id, const uint8_t *data, uint16_t len) {
     return true;
 }
 
-static void bridge_poll(void) {
+void bridge_poll(void) {
     if (HAL_GPIO_ReadPin(ESP_DATA_REQ_PORT, ESP_DATA_REQ_PIN) == GPIO_PIN_RESET) {
         return;
     }

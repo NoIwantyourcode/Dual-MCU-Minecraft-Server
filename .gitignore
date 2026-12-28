@@ -64,6 +64,7 @@ firmware/**/EWARM/Release/
 *-backups/
 *.kicad_prl
 fp-info-cache
+**/.history/
 *.dsn
 *.ses
 *.rpt

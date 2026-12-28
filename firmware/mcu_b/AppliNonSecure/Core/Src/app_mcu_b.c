@@ -14,6 +14,7 @@
 #include "board_pins.h"
 #include "ipc_protocol.h"
 #include "parallel_bus.h"
+#include "ext_mem.h"
 
 static uint8_t g_rx_buf[IPC_MAX_PAYLOAD];
 static uint8_t g_tx_buf[IPC_MAX_PAYLOAD];
@@ -73,6 +74,17 @@ __attribute__((weak)) uint16_t bareiron_generate_chunk_rle(int32_t cx, int32_t c
     return 256U;
 }
 
+#ifdef STM32_DUAL_MCU
+#include "worldgen.h"
+
+uint8_t bareiron_worker_build_section(int cx, int cy, int cz,
+                                      uint32_t seed, uint8_t out_sec[4096]) {
+    (void)seed;
+    uint8_t flag = buildChunkSection(cx, cy, cz);
+    memcpy(out_sec, chunk_section, 4096U);
+    return flag;
+}
+#else
 __attribute__((weak)) uint8_t bareiron_worker_build_section(int cx, int cy, int cz,
                                                             uint32_t seed, uint8_t out_sec[4096]) {
     /* Weak test pattern until bareiron src/worldgen.c + registries are linked.
@@ -95,6 +107,7 @@ __attribute__((weak)) uint8_t bareiron_worker_build_section(int cx, int cy, int 
     }
     return 1U;
 }
+#endif
 
 static void handle_command(const ipc_hdr_t *hdr, const uint8_t *payload) {
     switch (hdr->cmd) {
@@ -172,9 +185,13 @@ static void handle_command(const ipc_hdr_t *hdr, const uint8_t *payload) {
             break;
         }
 
-        case IPC_CMD_FLUSH_WORLD:
-            parallel_bus_send_frame(BUS_ROLE_MCU_B, IPC_CMD_ACK, hdr->seq, NULL, 0, 20U);
+        case IPC_CMD_FLUSH_WORLD: {
+            bool ok = ext_mem_flash_save_deltas(g_deltas, MAX_BLOCK_DELTAS,
+                                                (uint16_t)sizeof(block_delta_t));
+            parallel_bus_send_frame(BUS_ROLE_MCU_B, ok ? IPC_CMD_ACK : IPC_CMD_ERR,
+                                    hdr->seq, NULL, 0, 20U);
             break;
+        }
 
         default:
             parallel_bus_send_frame(BUS_ROLE_MCU_B, IPC_CMD_ERR, hdr->seq, NULL, 0, 20U);
@@ -185,6 +202,10 @@ static void handle_command(const ipc_hdr_t *hdr, const uint8_t *payload) {
 void app_mcu_b_init(void) {
     parallel_bus_init(BUS_ROLE_MCU_B);
     memset(g_deltas, 0, sizeof(g_deltas));
+    ext_mem_init();
+    uint32_t loaded = 0;
+    (void)ext_mem_flash_load_deltas(g_deltas, MAX_BLOCK_DELTAS,
+                                    (uint16_t)sizeof(block_delta_t), &loaded);
 }
 
 void app_mcu_b_loop(void) {

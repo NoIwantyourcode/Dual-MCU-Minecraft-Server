@@ -94,6 +94,7 @@ ssize_t bareiron_port_recv_all(int client_fd, void *buf, size_t n, uint8_t requi
         if (get_program_time() >= deadline_us) {
             return -1;
         }
+        bridge_poll(); /* Pump incoming SPI frames while waiting for bytes */
     }
     return (ssize_t)got;
 }
