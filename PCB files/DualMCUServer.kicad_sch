@@ -39308,12 +39308,6 @@
 		)
 	)
 	(junction
-		(at 363.22 379.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0029e847-34a8-409a-a4b9-7a52ef4080f0")
-	)
-	(junction
 		(at 546.1 200.66)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -39518,12 +39512,6 @@
 		(uuid "1bf3ea07-847c-4d18-ab4e-ed705998c3bb")
 	)
 	(junction
-		(at 218.44 369.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "1ed4effa-9140-44ee-83db-bf94d2bd31a4")
-	)
-	(junction
 		(at 73.66 400.05)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -39680,12 +39668,6 @@
 		(uuid "359cb479-4ec8-42a0-a844-9c0f0335d7df")
 	)
 	(junction
-		(at 226.06 369.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "375e33aa-729d-418c-a9f2-475b62c7d77a")
-	)
-	(junction
 		(at 119.38 389.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -39710,10 +39692,10 @@
 		(uuid "3b32bcee-2f90-4427-8902-a03dbbc3234d")
 	)
 	(junction
-		(at 254 69.85)
+		(at 466.09 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3c86e6ab-f307-4fab-a85e-e321e163a2c9")
+		(uuid "3bf7e6a5-c27a-4077-94f5-193c3e64b0e0")
 	)
 	(junction
 		(at 279.4 400.05)
@@ -39782,16 +39764,16 @@
 		(uuid "42702132-a65f-4e46-8324-f0362077c28b")
 	)
 	(junction
+		(at 464.82 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "42cfc3c6-1ed0-4d61-a3ac-167410583995")
+	)
+	(junction
 		(at 142.24 400.05)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "42dc0aa3-274d-487a-856a-77cd2bf96e1b")
-	)
-	(junction
-		(at 265.43 25.4)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "46ef0a06-35dc-48d2-902c-9e021d9af9f1")
 	)
 	(junction
 		(at 30.48 55.88)
@@ -39810,12 +39792,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "494a7b75-5c66-43ae-81d0-bbe00110e5ec")
-	)
-	(junction
-		(at 370.84 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "4aada7c1-3636-4ab0-bb7a-d1f5822bc108")
 	)
 	(junction
 		(at 96.52 389.89)
@@ -39938,12 +39914,6 @@
 		(uuid "5fc115d5-91de-4e10-9a79-e06a46896b7c")
 	)
 	(junction
-		(at 226.06 379.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "609dd209-b2ae-4789-8d93-8924c6fa06d0")
-	)
-	(junction
 		(at 104.14 379.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -40026,6 +39996,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6e986214-77f3-4ba5-8cd7-3e264e671d86")
+	)
+	(junction
+		(at 344.17 36.83)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "6fde99c7-cd00-4b5b-8df0-3ab56444e35b")
 	)
 	(junction
 		(at 233.68 400.05)
@@ -40136,12 +40112,6 @@
 		(uuid "7e1daa07-73f0-43a2-8036-dfc72344615d")
 	)
 	(junction
-		(at 367.03 62.23)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "826f8e92-e634-479a-ac16-1eaf452709bf")
-	)
-	(junction
 		(at 304.8 379.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -40232,12 +40202,6 @@
 		(uuid "950a3b59-1b0d-4eb3-978b-75adc9a0dc8e")
 	)
 	(junction
-		(at 370.84 379.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "957aee0b-505e-42a5-b1ce-369abe98a6ac")
-	)
-	(junction
 		(at 532.13 138.43)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -40322,12 +40286,6 @@
 		(uuid "a1ff74dc-5785-453a-9e0e-26082e2dbc1b")
 	)
 	(junction
-		(at 219.71 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a240bb62-2f4c-4f97-b807-407d568f9474")
-	)
-	(junction
 		(at 452.12 59.69)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -40374,12 +40332,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "a61a0700-6f50-4b0f-89cc-939a39b31b9c")
-	)
-	(junction
-		(at 378.46 379.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "a74d2f54-726c-41ea-afb1-05700b15cc36")
 	)
 	(junction
 		(at 317.5 389.89)
@@ -40460,12 +40412,6 @@
 		(uuid "b37201f1-f558-4a98-8c1a-acb6a37bccbf")
 	)
 	(junction
-		(at 378.46 369.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b50af3ed-fa33-4d21-922e-1f3c42afe155")
-	)
-	(junction
 		(at 195.58 400.05)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -40476,12 +40422,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "b64d56ab-048c-4c1e-b0ef-17e8e8f123a1")
-	)
-	(junction
-		(at 218.44 379.73)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "b94b1a36-7dc7-4c22-a9d3-3b7b7aa91c0a")
 	)
 	(junction
 		(at 270.51 87.63)
@@ -40554,12 +40494,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c7c71f04-5b71-4e94-a865-4e9a74c4def1")
-	)
-	(junction
-		(at 363.22 369.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "c8f39e17-9bc5-4cdc-bce0-8b8f9fa71eed")
 	)
 	(junction
 		(at 210.82 369.57)
@@ -40706,12 +40640,6 @@
 		(uuid "e4879a95-1da8-4aad-bac3-a7dcda6dcf4d")
 	)
 	(junction
-		(at 344.17 52.07)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "e59005ef-8471-4778-a473-88b283af6c21")
-	)
-	(junction
 		(at 88.9 379.73)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -40754,22 +40682,10 @@
 		(uuid "eb82f61c-a39d-46ff-9c0a-4c0e59e68cd2")
 	)
 	(junction
-		(at 228.6 57.15)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "ebde3d9c-2e31-42e8-afe0-01f181927151")
-	)
-	(junction
 		(at 195.58 379.73)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ee6d9f66-2815-42dd-9991-5c92fdabea8a")
-	)
-	(junction
-		(at 370.84 369.57)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "f0dc61a2-1bae-48e4-bc1e-ec521bc39135")
 	)
 	(junction
 		(at 154.94 50.8)
@@ -41909,16 +41825,6 @@
 	)
 	(wire
 		(pts
-			(xy 33.02 48.26) (xy 33.02 50.8)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "022c8e05-c9b9-4a40-9001-88c7b5ee05b4")
-	)
-	(wire
-		(pts
 			(xy 226.06 77.47) (xy 232.41 77.47)
 		)
 		(stroke
@@ -42009,16 +41915,6 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 44.45) (xy 181.61 45.72)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "0691cea9-5438-4266-be47-6c446ea6b3e2")
-	)
-	(wire
-		(pts
 			(xy 154.94 218.44) (xy 133.35 218.44)
 		)
 		(stroke
@@ -42049,7 +41945,7 @@
 	)
 	(wire
 		(pts
-			(xy 320.04 62.23) (xy 367.03 62.23)
+			(xy 320.04 62.23) (xy 372.11 62.23)
 		)
 		(stroke
 			(width 0.0762)
@@ -42079,16 +41975,6 @@
 	)
 	(wire
 		(pts
-			(xy 386.08 377.19) (xy 386.08 379.73)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "072eb0e1-c9ff-469a-bdad-5b8072cb1d38")
-	)
-	(wire
-		(pts
 			(xy 250.19 245.11) (xy 271.78 245.11)
 		)
 		(stroke
@@ -42096,16 +41982,6 @@
 			(type default)
 		)
 		(uuid "0778ff80-6b03-4256-88c0-757161949ecf")
-	)
-	(wire
-		(pts
-			(xy 226.06 377.19) (xy 226.06 379.73)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "07bd6580-5458-4374-b4cf-5e8ce4fc7f87")
 	)
 	(wire
 		(pts
@@ -42139,16 +42015,6 @@
 	)
 	(wire
 		(pts
-			(xy 177.8 72.39) (xy 177.8 71.12)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "08ca095f-b38a-4d78-8fcf-a0fbd339b1e3")
-	)
-	(wire
-		(pts
 			(xy 294.64 389.89) (xy 294.64 392.43)
 		)
 		(stroke
@@ -42179,7 +42045,7 @@
 	)
 	(wire
 		(pts
-			(xy 339.09 36.83) (xy 349.25 36.83)
+			(xy 339.09 36.83) (xy 344.17 36.83)
 		)
 		(stroke
 			(width 0.0762)
@@ -42329,16 +42195,6 @@
 	)
 	(wire
 		(pts
-			(xy 217.17 57.15) (xy 219.71 57.15)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "0e4b4b68-ee60-498c-9896-649afcdfcfc4")
-	)
-	(wire
-		(pts
 			(xy 250.19 219.71) (xy 271.78 219.71)
 		)
 		(stroke
@@ -42356,16 +42212,6 @@
 			(type default)
 		)
 		(uuid "0f12cf13-7b81-44ee-a1d5-d8a51b31e9e9")
-	)
-	(wire
-		(pts
-			(xy 219.71 57.15) (xy 228.6 57.15)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "10240237-62c4-42b6-bfc3-9e14c6738545")
 	)
 	(wire
 		(pts
@@ -42446,26 +42292,6 @@
 			(type default)
 		)
 		(uuid "11c37391-29db-4049-973c-49d884a9977f")
-	)
-	(wire
-		(pts
-			(xy 500.38 252.73) (xy 502.92 252.73)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "11de6aef-377b-4010-b03e-c8e6b4299d26")
-	)
-	(wire
-		(pts
-			(xy 245.11 90.17) (xy 245.11 88.9)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "11dfba3e-b2c5-4a2c-b3b0-870e797b44b8")
 	)
 	(wire
 		(pts
@@ -42609,6 +42435,16 @@
 	)
 	(wire
 		(pts
+			(xy 344.17 33.02) (xy 344.17 36.83)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "18cbed93-9870-4e46-a79b-b0079d35a390")
+	)
+	(wire
+		(pts
 			(xy 35.56 397.51) (xy 35.56 400.05)
 		)
 		(stroke
@@ -42636,16 +42472,6 @@
 			(type default)
 		)
 		(uuid "19d81007-b89c-4152-8694-15b7d4bc2d8a")
-	)
-	(wire
-		(pts
-			(xy 30.48 58.42) (xy 30.48 55.88)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "19d81846-0b67-4d2a-b6f6-e5bba0ed341e")
 	)
 	(wire
 		(pts
@@ -42759,16 +42585,6 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 73.66) (xy 254 73.66)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "1de6875c-8f31-48f4-a3d1-0a5feecbe842")
-	)
-	(wire
-		(pts
 			(xy 203.2 389.89) (xy 210.82 389.89)
 		)
 		(stroke
@@ -42839,16 +42655,6 @@
 	)
 	(wire
 		(pts
-			(xy 76.2 35.56) (xy 76.2 34.29)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "1f805e6c-13a6-4166-ab63-d2aefd4c1810")
-	)
-	(wire
-		(pts
 			(xy 284.48 377.19) (xy 284.48 379.73)
 		)
 		(stroke
@@ -42866,16 +42672,6 @@
 			(type default)
 		)
 		(uuid "200e18f9-8f8b-43a9-8431-407c546b76d1")
-	)
-	(wire
-		(pts
-			(xy 43.18 80.01) (xy 43.18 76.2)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "201e76ce-97fd-4a83-b649-62d844b7d63f")
 	)
 	(wire
 		(pts
@@ -42949,16 +42745,6 @@
 	)
 	(wire
 		(pts
-			(xy 530.86 320.04) (xy 528.32 320.04)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "22331942-b181-4b42-8765-27199b380729")
-	)
-	(wire
-		(pts
 			(xy 494.03 335.28) (xy 508 335.28)
 		)
 		(stroke
@@ -42999,7 +42785,7 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 57.15) (xy 375.92 57.15)
+			(xy 320.04 57.15) (xy 375.92 57.15)
 		)
 		(stroke
 			(width 0.0762)
@@ -43019,23 +42805,13 @@
 	)
 	(wire
 		(pts
-			(xy 250.19 25.4) (xy 265.43 25.4)
+			(xy 250.19 25.4) (xy 270.51 25.4)
 		)
 		(stroke
 			(width 0.0762)
 			(type default)
 		)
 		(uuid "22fb6c19-5589-4a45-9359-54905573b8ed")
-	)
-	(wire
-		(pts
-			(xy 219.71 68.58) (xy 219.71 67.31)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "234a4059-7ed2-4c3e-8790-79a62b87dce5")
 	)
 	(wire
 		(pts
@@ -43059,16 +42835,6 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 369.57) (xy 370.84 372.11)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "24819496-f90b-4c27-97ee-7bebf3139e34")
-	)
-	(wire
-		(pts
 			(xy 165.1 389.89) (xy 165.1 392.43)
 		)
 		(stroke
@@ -43076,16 +42842,6 @@
 			(type default)
 		)
 		(uuid "24a26eba-0151-433e-840d-b8b3b555e994")
-	)
-	(wire
-		(pts
-			(xy 370.84 45.72) (xy 370.84 46.99)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "24a85957-0c76-426c-9576-d907112094a5")
 	)
 	(wire
 		(pts
@@ -43169,16 +42925,6 @@
 	)
 	(wire
 		(pts
-			(xy 341.63 93.98) (xy 341.63 92.71)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "26999828-7e15-46e8-a850-0806444b5ad1")
-	)
-	(wire
-		(pts
 			(xy 408.94 97.79) (xy 415.29 97.79)
 		)
 		(stroke
@@ -43206,6 +42952,16 @@
 			(type default)
 		)
 		(uuid "26cdb524-981e-4897-b34d-355185e2344e")
+	)
+	(wire
+		(pts
+			(xy 468.63 59.69) (xy 466.09 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27040143-86f6-40fe-bb3f-5d1aa3e639e8")
 	)
 	(wire
 		(pts
@@ -43279,26 +43035,6 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 377.19) (xy 363.22 379.73)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "295d9f9f-d9db-4032-852e-7d1f88aa80d1")
-	)
-	(wire
-		(pts
-			(xy 458.47 86.36) (xy 462.28 86.36)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "296fafbf-0130-4d02-9362-1757d141c5f6")
-	)
-	(wire
-		(pts
 			(xy 546.1 196.85) (xy 552.45 196.85)
 		)
 		(stroke
@@ -43316,16 +43052,6 @@
 			(type default)
 		)
 		(uuid "29cc8fd7-2541-4707-adb7-1d110a225296")
-	)
-	(wire
-		(pts
-			(xy 320.04 57.15) (xy 370.84 57.15)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "2a0775df-fa97-4652-a66b-1a0824fcf61a")
 	)
 	(wire
 		(pts
@@ -43469,16 +43195,6 @@
 	)
 	(wire
 		(pts
-			(xy 500.38 259.08) (xy 502.92 259.08)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "2e5f3de9-2fa3-4a31-9272-067fed6eed9f")
-	)
-	(wire
-		(pts
 			(xy 246.38 207.01) (xy 246.38 210.82)
 		)
 		(stroke
@@ -43619,16 +43335,6 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 67.31) (xy 39.37 66.04)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "33cc39cd-2976-43d1-8a5e-c360cfd21fdd")
-	)
-	(wire
-		(pts
 			(xy 410.21 151.13) (xy 422.91 151.13)
 		)
 		(stroke
@@ -43689,6 +43395,16 @@
 	)
 	(wire
 		(pts
+			(xy 25.4 379.73) (xy 218.44 379.73)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "34e896e2-ae0d-4a83-907c-ed56d2ba3951")
+	)
+	(wire
+		(pts
 			(xy 64.77 66.04) (xy 64.77 60.96)
 		)
 		(stroke
@@ -43746,16 +43462,6 @@
 			(type default)
 		)
 		(uuid "364179bb-4b63-4484-80db-6f6a50a8de8c")
-	)
-	(wire
-		(pts
-			(xy 33.02 39.37) (xy 33.02 40.64)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "36874591-0f65-4e4f-8b83-64e7990a2248")
 	)
 	(wire
 		(pts
@@ -43849,16 +43555,6 @@
 	)
 	(wire
 		(pts
-			(xy 363.22 369.57) (xy 363.22 372.11)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "3a563119-2aa3-47dd-8f50-341fca65584a")
-	)
-	(wire
-		(pts
 			(xy 287.02 389.89) (xy 287.02 392.43)
 		)
 		(stroke
@@ -43886,6 +43582,16 @@
 			(type default)
 		)
 		(uuid "3b681b82-ea93-4474-844e-3379ed358191")
+	)
+	(wire
+		(pts
+			(xy 344.17 36.83) (xy 349.25 36.83)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "3bcb1505-3184-468f-b794-254263433dbc")
 	)
 	(wire
 		(pts
@@ -43969,26 +43675,6 @@
 	)
 	(wire
 		(pts
-			(xy 367.03 64.77) (xy 367.03 62.23)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "4042fd4f-8364-4239-b175-67f69bc720a1")
-	)
-	(wire
-		(pts
-			(xy 386.08 369.57) (xy 386.08 372.11)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "40f96b51-48bc-4c25-a1bb-9576c15b0f67")
-	)
-	(wire
-		(pts
 			(xy 133.35 71.12) (xy 133.35 73.66)
 		)
 		(stroke
@@ -44026,26 +43712,6 @@
 			(type default)
 		)
 		(uuid "41bbf7fa-6644-41ec-93f7-2860e740cf33")
-	)
-	(wire
-		(pts
-			(xy 462.28 86.36) (xy 462.28 88.9)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "41c50f78-a36f-4018-a47c-63a615f2076d")
-	)
-	(wire
-		(pts
-			(xy 181.61 53.34) (xy 181.61 55.88)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "420d4cae-0498-49d8-ad04-f638e57fc574")
 	)
 	(wire
 		(pts
@@ -44309,16 +43975,6 @@
 	)
 	(wire
 		(pts
-			(xy 222.25 40.64) (xy 222.25 41.91)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "492edf2f-518e-4baf-b0e6-6fcf0e053a48")
-	)
-	(wire
-		(pts
 			(xy 553.72 254) (xy 558.8 254)
 		)
 		(stroke
@@ -44329,7 +43985,7 @@
 	)
 	(wire
 		(pts
-			(xy 461.01 59.69) (xy 466.09 59.69)
+			(xy 468.63 59.69) (xy 466.09 59.69)
 		)
 		(stroke
 			(width 0.0762)
@@ -44346,16 +44002,6 @@
 			(type default)
 		)
 		(uuid "4aac1346-31bb-4b17-9e52-350203da2580")
-	)
-	(wire
-		(pts
-			(xy 360.68 369.57) (xy 363.22 369.57)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "4b6ee6b7-9766-4cbf-9c15-688bab8f7589")
 	)
 	(wire
 		(pts
@@ -44416,16 +44062,6 @@
 			(type default)
 		)
 		(uuid "4d991b5e-2090-4a23-8d01-ce664cc0b169")
-	)
-	(wire
-		(pts
-			(xy 254 73.66) (xy 254 69.85)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "4dc6b021-699e-4056-984c-65bb611c17ed")
 	)
 	(wire
 		(pts
@@ -44496,6 +44132,16 @@
 			(type default)
 		)
 		(uuid "4f6ace07-955d-41c3-8f33-17041eb77686")
+	)
+	(wire
+		(pts
+			(xy 468.63 100.33) (xy 464.82 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4fe9c640-4f1a-40f1-9387-ab58f06b4c7e")
 	)
 	(wire
 		(pts
@@ -44769,26 +44415,6 @@
 	)
 	(wire
 		(pts
-			(xy 232.41 81.28) (xy 232.41 77.47)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "579aefd2-bd7e-42fa-a8e2-a6f061040287")
-	)
-	(wire
-		(pts
-			(xy 455.93 93.98) (xy 455.93 95.25)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "58037722-13c7-403b-a5c5-a78093167301")
-	)
-	(wire
-		(pts
 			(xy 129.54 269.24) (xy 148.59 269.24)
 		)
 		(stroke
@@ -44806,16 +44432,6 @@
 			(type default)
 		)
 		(uuid "587abb77-f17c-470a-b2e4-378b861ac0a7")
-	)
-	(wire
-		(pts
-			(xy 55.88 76.2) (xy 55.88 80.01)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "5908ebf8-805d-4538-b61a-5f248d5eec36")
 	)
 	(wire
 		(pts
@@ -44849,7 +44465,7 @@
 	)
 	(wire
 		(pts
-			(xy 459.74 100.33) (xy 464.82 100.33)
+			(xy 468.63 100.33) (xy 464.82 100.33)
 		)
 		(stroke
 			(width 0.0762)
@@ -44886,16 +44502,6 @@
 			(type default)
 		)
 		(uuid "5b587ddc-378f-4d22-999b-da9c017463b0")
-	)
-	(wire
-		(pts
-			(xy 529.59 48.26) (xy 529.59 52.07)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "5b7d138f-637f-46fa-89ee-d4ba9becfaf5")
 	)
 	(wire
 		(pts
@@ -44939,26 +44545,6 @@
 	)
 	(wire
 		(pts
-			(xy 219.71 59.69) (xy 219.71 57.15)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "5cd05524-4f2f-43ea-934f-d844487ccf5f")
-	)
-	(wire
-		(pts
-			(xy 367.03 62.23) (xy 372.11 62.23)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "5d61899d-2583-4d33-9b81-fd891fb199b3")
-	)
-	(wire
-		(pts
 			(xy 251.46 191.77) (xy 271.78 191.77)
 		)
 		(stroke
@@ -44976,16 +44562,6 @@
 			(type default)
 		)
 		(uuid "5dd2134d-2770-4930-b654-cd6535b1b15a")
-	)
-	(wire
-		(pts
-			(xy 144.78 71.12) (xy 146.05 71.12)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "5e34cac5-de97-4f6d-b0d9-b4958318522f")
 	)
 	(wire
 		(pts
@@ -45016,36 +44592,6 @@
 			(type default)
 		)
 		(uuid "5ee35fc5-6dfa-4b4c-80e5-170d4a712ea3")
-	)
-	(wire
-		(pts
-			(xy 232.41 90.17) (xy 232.41 88.9)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "5f0c3f3b-2f80-44bb-85cc-6f123c62f84d")
-	)
-	(wire
-		(pts
-			(xy 344.17 33.02) (xy 344.17 40.64)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "5f6d38dd-e0d0-4848-8dd0-17c5724bae1e")
-	)
-	(wire
-		(pts
-			(xy 530.86 313.69) (xy 528.32 313.69)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "5fed29bc-f977-4e52-b755-348a36c5b561")
 	)
 	(wire
 		(pts
@@ -45209,26 +44755,6 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 369.57) (xy 386.08 369.57)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "673a8003-5d49-4490-9dee-979d939c02ad")
-	)
-	(wire
-		(pts
-			(xy 529.59 45.72) (xy 529.59 48.26)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "677aaa39-f7fa-486a-854e-c308a431b864")
-	)
-	(wire
-		(pts
 			(xy 62.23 175.26) (xy 82.55 175.26)
 		)
 		(stroke
@@ -45379,16 +44905,6 @@
 	)
 	(wire
 		(pts
-			(xy 462.28 93.98) (xy 462.28 95.25)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "6c904de6-3444-4150-8a50-49a1bfab787e")
-	)
-	(wire
-		(pts
 			(xy 81.28 45.72) (xy 85.09 45.72)
 		)
 		(stroke
@@ -45396,26 +44912,6 @@
 			(type default)
 		)
 		(uuid "6ce83ed3-f3bc-49ed-81d9-f7f06f91713d")
-	)
-	(wire
-		(pts
-			(xy 367.03 73.66) (xy 367.03 72.39)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "6d73a812-67d6-4fb4-8aa7-b87fec124a32")
-	)
-	(wire
-		(pts
-			(xy 350.52 66.04) (xy 350.52 67.31)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "6dd752e8-9117-47c1-9b92-b117da2c6c24")
 	)
 	(wire
 		(pts
@@ -45559,16 +45055,6 @@
 	)
 	(wire
 		(pts
-			(xy 532.13 134.62) (xy 532.13 138.43)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "731f211f-e4f0-4335-9317-7e11d21432fc")
-	)
-	(wire
-		(pts
 			(xy 492.76 90.17) (xy 485.14 90.17)
 		)
 		(stroke
@@ -45589,16 +45075,6 @@
 	)
 	(wire
 		(pts
-			(xy 334.01 72.39) (xy 335.28 72.39)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "7399d39d-7056-41b4-9c6b-e32132165e64")
-	)
-	(wire
-		(pts
 			(xy 149.86 389.89) (xy 157.48 389.89)
 		)
 		(stroke
@@ -45609,16 +45085,6 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 91.44) (xy 355.6 90.17)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "741ad4b0-7cdb-4f6e-a177-034fd81dcf1e")
-	)
-	(wire
-		(pts
 			(xy 104.14 389.89) (xy 104.14 392.43)
 		)
 		(stroke
@@ -45626,16 +45092,6 @@
 			(type default)
 		)
 		(uuid "74da9768-0610-4768-a061-2bf5f716e270")
-	)
-	(wire
-		(pts
-			(xy 233.68 369.57) (xy 233.68 372.11)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "750c8aa1-1aef-446a-ac28-5f36604e4607")
 	)
 	(wire
 		(pts
@@ -45749,26 +45205,6 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 369.57) (xy 378.46 369.57)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "792f87fc-fd27-445d-bef1-f7606eda71f7")
-	)
-	(wire
-		(pts
-			(xy 350.52 74.93) (xy 350.52 77.47)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "795684e6-9332-4a17-957b-350b02dace73")
-	)
-	(wire
-		(pts
 			(xy 284.48 369.57) (xy 284.48 372.11)
 		)
 		(stroke
@@ -45776,16 +45212,6 @@
 			(type default)
 		)
 		(uuid "7991d09f-8012-46b1-b15f-1e4ba8d60047")
-	)
-	(wire
-		(pts
-			(xy 254 69.85) (xy 274.32 69.85)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "79e5234d-07e7-4b1b-b4e8-a51e1f90938b")
 	)
 	(wire
 		(pts
@@ -45816,16 +45242,6 @@
 			(type default)
 		)
 		(uuid "7b02b276-547c-44b1-82c9-47c43f400654")
-	)
-	(wire
-		(pts
-			(xy 532.13 125.73) (xy 532.13 127)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "7b2b07c1-b359-487a-8343-38e133d65bb9")
 	)
 	(wire
 		(pts
@@ -45909,16 +45325,6 @@
 	)
 	(wire
 		(pts
-			(xy 265.43 25.4) (xy 270.51 25.4)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "7cc26dc7-f99a-4a61-a915-42251f351ebb")
-	)
-	(wire
-		(pts
 			(xy 88.9 369.57) (xy 96.52 369.57)
 		)
 		(stroke
@@ -45949,7 +45355,7 @@
 	)
 	(wire
 		(pts
-			(xy 243.84 69.85) (xy 254 69.85)
+			(xy 243.84 69.85) (xy 274.32 69.85)
 		)
 		(stroke
 			(width 0.0762)
@@ -46296,16 +45702,6 @@
 			(type default)
 		)
 		(uuid "89e42864-d9a1-4fe7-83b2-db7afeb7a35e")
-	)
-	(wire
-		(pts
-			(xy 228.6 59.69) (xy 228.6 57.15)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "8a339235-e614-4bdc-9546-b5628bbb9caf")
 	)
 	(wire
 		(pts
@@ -46679,16 +46075,6 @@
 	)
 	(wire
 		(pts
-			(xy 233.68 377.19) (xy 233.68 379.73)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "96c1226a-e5b7-432e-8a94-7b8c473d677d")
-	)
-	(wire
-		(pts
 			(xy 350.52 377.19) (xy 350.52 379.73)
 		)
 		(stroke
@@ -46809,16 +46195,6 @@
 	)
 	(wire
 		(pts
-			(xy 360.68 379.73) (xy 386.08 379.73)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "9a6639e1-8eb5-4bb6-baed-99799e9afe7a")
-	)
-	(wire
-		(pts
 			(xy 452.12 68.58) (xy 452.12 72.39)
 		)
 		(stroke
@@ -46826,16 +46202,6 @@
 			(type default)
 		)
 		(uuid "9a7bf7f6-4090-45ad-81d6-32eb6850229a")
-	)
-	(wire
-		(pts
-			(xy 222.25 49.53) (xy 222.25 52.07)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "9aa2cb3a-c200-4535-a04e-076bfeb8c67f")
 	)
 	(wire
 		(pts
@@ -46959,16 +46325,6 @@
 	)
 	(wire
 		(pts
-			(xy 55.88 88.9) (xy 55.88 87.63)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "9c786c9b-45aa-476f-82e0-8e13fe5ab58c")
-	)
-	(wire
-		(pts
 			(xy 464.82 100.33) (xy 464.82 95.25)
 		)
 		(stroke
@@ -47076,16 +46432,6 @@
 			(type default)
 		)
 		(uuid "9f600c78-6572-46a6-a6f9-e9d2febdea52")
-	)
-	(wire
-		(pts
-			(xy 152.4 92.71) (xy 152.4 91.44)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "a053242b-881a-4e55-a4da-7de4d4a9fc51")
 	)
 	(wire
 		(pts
@@ -47209,16 +46555,6 @@
 	)
 	(wire
 		(pts
-			(xy 341.63 85.09) (xy 341.63 82.55)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "a3e05e5f-2049-4a24-945c-b7904a1766be")
-	)
-	(wire
-		(pts
 			(xy 412.75 45.72) (xy 412.75 46.99)
 		)
 		(stroke
@@ -47299,16 +46635,6 @@
 	)
 	(wire
 		(pts
-			(xy 166.37 90.17) (xy 166.37 88.9)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "a6bc4fdd-425e-41fa-8503-9e4ba2d5b476")
-	)
-	(wire
-		(pts
 			(xy 543.56 320.04) (xy 543.56 321.31)
 		)
 		(stroke
@@ -47356,6 +46682,16 @@
 			(type default)
 		)
 		(uuid "a8419ae9-93f0-435a-8849-9047993e7814")
+	)
+	(wire
+		(pts
+			(xy 466.09 59.69) (xy 461.01 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a8422498-6018-4362-9834-2830568588dc")
 	)
 	(wire
 		(pts
@@ -47469,16 +46805,6 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 73.66) (xy 161.29 76.2)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "aa7e4375-ea1e-49b5-94e5-9533e78207da")
-	)
-	(wire
-		(pts
 			(xy 274.32 347.98) (xy 274.32 351.79)
 		)
 		(stroke
@@ -47579,16 +46905,6 @@
 	)
 	(wire
 		(pts
-			(xy 226.06 369.57) (xy 226.06 372.11)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "ac4ecdb3-4f3c-4a53-9d82-6a5b4bcb1076")
-	)
-	(wire
-		(pts
 			(xy 246.38 347.98) (xy 274.32 347.98)
 		)
 		(stroke
@@ -47596,16 +46912,6 @@
 			(type default)
 		)
 		(uuid "ac64611c-aacc-40d7-a939-55dee9a5b5c2")
-	)
-	(wire
-		(pts
-			(xy 571.5 313.69) (xy 568.96 313.69)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "ac69dc1c-1197-406c-b5f4-c94220fbfd14")
 	)
 	(wire
 		(pts
@@ -47626,16 +46932,6 @@
 			(type default)
 		)
 		(uuid "acfc376a-f170-423d-abba-9dbf28b536b1")
-	)
-	(wire
-		(pts
-			(xy 546.1 254) (xy 548.64 254)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "ad5ff6ea-8045-4ed4-8228-38b0ec1bfa25")
 	)
 	(wire
 		(pts
@@ -47889,16 +47185,6 @@
 	)
 	(wire
 		(pts
-			(xy 370.84 54.61) (xy 370.84 57.15)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "b4319377-ddf0-4b49-a7d0-94dc3d6ccbc7")
-	)
-	(wire
-		(pts
 			(xy 210.82 389.89) (xy 218.44 389.89)
 		)
 		(stroke
@@ -47916,16 +47202,6 @@
 			(type default)
 		)
 		(uuid "b4d554d1-8a1f-49f9-b63c-edb1cda42545")
-	)
-	(wire
-		(pts
-			(xy 546.1 260.35) (xy 548.64 260.35)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "b4f4f651-7cb6-493e-ad48-f50b2fc8fae9")
 	)
 	(wire
 		(pts
@@ -48009,16 +47285,6 @@
 	)
 	(wire
 		(pts
-			(xy 571.5 320.04) (xy 568.96 320.04)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "b87eda04-2f69-46f9-8336-f9f9a9f9f236")
-	)
-	(wire
-		(pts
 			(xy 62.23 160.02) (xy 82.55 160.02)
 		)
 		(stroke
@@ -48049,16 +47315,6 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 83.82) (xy 152.4 81.28)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "b96f135e-6d9e-4a5b-803e-a52213fc7517")
-	)
-	(wire
-		(pts
 			(xy 130.81 88.9) (xy 134.62 88.9)
 		)
 		(stroke
@@ -48066,26 +47322,6 @@
 			(type default)
 		)
 		(uuid "b9ca038b-c7eb-4d59-88a7-ba73b0b9dc66")
-	)
-	(wire
-		(pts
-			(xy 265.43 27.94) (xy 265.43 25.4)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "b9e24f3a-32b4-4898-84a2-dc810549020f")
-	)
-	(wire
-		(pts
-			(xy 76.2 26.67) (xy 76.2 24.13)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "ba24e1ab-a659-4548-84d8-7e8b42ef6ce4")
 	)
 	(wire
 		(pts
@@ -48129,16 +47365,6 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 369.57) (xy 378.46 372.11)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "bb8b5382-10fd-48b8-85d2-29c726ac1f23")
-	)
-	(wire
-		(pts
 			(xy 339.09 48.26) (xy 339.09 52.07)
 		)
 		(stroke
@@ -48166,16 +47392,6 @@
 			(type default)
 		)
 		(uuid "bbce3cf0-4be1-47b7-b439-5977bab233cb")
-	)
-	(wire
-		(pts
-			(xy 166.37 81.28) (xy 166.37 78.74)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "bc035f08-2f93-4ac1-80b3-e1dd1995d2c5")
 	)
 	(wire
 		(pts
@@ -48389,16 +47605,6 @@
 	)
 	(wire
 		(pts
-			(xy 43.18 88.9) (xy 43.18 87.63)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "c19c554e-d2b8-4f77-b2e9-453c9cdc0159")
-	)
-	(wire
-		(pts
 			(xy 323.85 87.63) (xy 323.85 90.17)
 		)
 		(stroke
@@ -48469,46 +47675,6 @@
 	)
 	(wire
 		(pts
-			(xy 161.29 64.77) (xy 161.29 66.04)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "c40110d7-207c-49b9-ab1f-b0b7c089584b")
-	)
-	(wire
-		(pts
-			(xy 344.17 48.26) (xy 344.17 52.07)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "c448b667-e5a8-4b9f-b0ca-0a04b0d8f5ea")
-	)
-	(wire
-		(pts
-			(xy 265.43 36.83) (xy 265.43 35.56)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "c46aa058-55e5-4599-9181-c2ece7143745")
-	)
-	(wire
-		(pts
-			(xy 236.22 73.66) (xy 242.57 73.66)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "c4acf929-4739-4961-83a7-6b10d66bb3dd")
-	)
-	(wire
-		(pts
 			(xy 81.28 369.57) (xy 81.28 372.11)
 		)
 		(stroke
@@ -48536,36 +47702,6 @@
 			(type default)
 		)
 		(uuid "c5bc625e-2ec6-42e1-b07e-bd616c0bfd6e")
-	)
-	(wire
-		(pts
-			(xy 177.8 63.5) (xy 177.8 60.96)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "c6572614-a21c-4a21-a1c3-d048e4986942")
-	)
-	(wire
-		(pts
-			(xy 363.22 369.57) (xy 370.84 369.57)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "c6631307-0be0-45a7-94c0-a88d2c6765d2")
-	)
-	(wire
-		(pts
-			(xy 154.94 46.99) (xy 154.94 50.8)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "c7145731-567a-40fa-a7b6-2a5a5d846776")
 	)
 	(wire
 		(pts
@@ -48686,16 +47822,6 @@
 			(type default)
 		)
 		(uuid "cb179cf4-63ff-4546-935f-945af1346e1c")
-	)
-	(wire
-		(pts
-			(xy 30.48 67.31) (xy 30.48 66.04)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "cc484069-8c91-4206-9626-ebf822c09f0a")
 	)
 	(wire
 		(pts
@@ -48919,16 +48045,6 @@
 	)
 	(wire
 		(pts
-			(xy 355.6 82.55) (xy 355.6 80.01)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "d4a0d4a8-7c75-436d-82bc-5b335648fb13")
-	)
-	(wire
-		(pts
 			(xy 50.8 397.51) (xy 50.8 400.05)
 		)
 		(stroke
@@ -48999,16 +48115,6 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 377.19) (xy 378.46 379.73)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "d67b454d-9b91-4c70-ad35-dacaa688f5d5")
-	)
-	(wire
-		(pts
 			(xy 327.66 369.57) (xy 327.66 372.11)
 		)
 		(stroke
@@ -49039,6 +48145,16 @@
 	)
 	(wire
 		(pts
+			(xy 464.82 100.33) (xy 459.74 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7185bbc-04ed-4a8e-a639-949e08b33444")
+	)
+	(wire
+		(pts
 			(xy 154.94 226.06) (xy 133.35 226.06)
 		)
 		(stroke
@@ -49056,16 +48172,6 @@
 			(type default)
 		)
 		(uuid "d7e321e0-d02e-4eb8-a97e-7ae786470434")
-	)
-	(wire
-		(pts
-			(xy 210.82 369.57) (xy 218.44 369.57)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "d7ffcfb9-c77c-479e-b90d-3cf45512c5bb")
 	)
 	(wire
 		(pts
@@ -49186,16 +48292,6 @@
 			(type default)
 		)
 		(uuid "dc250a46-c287-4276-aa1a-d6bd6cdb9f02")
-	)
-	(wire
-		(pts
-			(xy 25.4 379.73) (xy 233.68 379.73)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "dcb9d812-3abf-4fb9-be3a-c64a63690080")
 	)
 	(wire
 		(pts
@@ -49339,7 +48435,7 @@
 	)
 	(wire
 		(pts
-			(xy 218.44 369.57) (xy 226.06 369.57)
+			(xy 210.82 369.57) (xy 218.44 369.57)
 		)
 		(stroke
 			(width 0.0762)
@@ -49499,7 +48595,7 @@
 	)
 	(wire
 		(pts
-			(xy 344.17 52.07) (xy 349.25 52.07)
+			(xy 339.09 52.07) (xy 349.25 52.07)
 		)
 		(stroke
 			(width 0.0762)
@@ -49516,16 +48612,6 @@
 			(type default)
 		)
 		(uuid "e736cab3-e2a2-4edb-bb07-bef8810b44d9")
-	)
-	(wire
-		(pts
-			(xy 339.09 52.07) (xy 344.17 52.07)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "e828162b-4d68-4413-b8db-90de12dd9385")
 	)
 	(wire
 		(pts
@@ -49809,16 +48895,6 @@
 	)
 	(wire
 		(pts
-			(xy 39.37 58.42) (xy 39.37 55.88)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "ee5244b4-c6ea-419a-940d-c6a86b09e53d")
-	)
-	(wire
-		(pts
 			(xy 344.17 194.31) (xy 322.58 194.31)
 		)
 		(stroke
@@ -49906,26 +48982,6 @@
 			(type default)
 		)
 		(uuid "f1974c3b-54ab-428b-91bb-a16061687a58")
-	)
-	(wire
-		(pts
-			(xy 228.6 68.58) (xy 228.6 67.31)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "f1ab9834-16d1-4bdd-abcf-19f1644dcedd")
-	)
-	(wire
-		(pts
-			(xy 370.84 377.19) (xy 370.84 379.73)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "f1d58591-8c19-463a-bb32-32751bac4834")
 	)
 	(wire
 		(pts
@@ -50026,16 +49082,6 @@
 			(type default)
 		)
 		(uuid "f3750cb5-b4aa-4826-a0a6-9397a685f22b")
-	)
-	(wire
-		(pts
-			(xy 226.06 369.57) (xy 233.68 369.57)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "f3a1cb6e-ed09-4dd1-8ef5-0b09faa70778")
 	)
 	(wire
 		(pts
@@ -50189,7 +49235,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 57.15) (xy 274.32 57.15)
+			(xy 217.17 57.15) (xy 274.32 57.15)
 		)
 		(stroke
 			(width 0.0762)
@@ -50336,16 +49382,6 @@
 			(type default)
 		)
 		(uuid "fca3bb75-1bf2-49f5-8d82-3c7ad45e7d10")
-	)
-	(wire
-		(pts
-			(xy 245.11 77.47) (xy 245.11 81.28)
-		)
-		(stroke
-			(width 0.0762)
-			(type default)
-		)
-		(uuid "fcd0b719-3ff3-4351-9387-1af18a252429")
 	)
 	(wire
 		(pts
@@ -50657,7 +49693,7 @@
 		)
 		(uuid "1fc6106f-c8e9-444f-96ce-89735b331ae0")
 	)
-	(label "D+_B"
+	(label "DB+"
 		(at 326.39 113.03 180)
 		(effects
 			(font
@@ -50767,7 +49803,7 @@
 		)
 		(uuid "3c4937a1-f70c-445e-8c8c-eb90e906d511")
 	)
-	(label "D+_B"
+	(label "DB+"
 		(at 563.88 213.36 180)
 		(effects
 			(font
@@ -51177,7 +50213,7 @@
 		)
 		(uuid "85443198-25be-435b-bf10-42f24b2105b1")
 	)
-	(label "D-_B"
+	(label "DB-"
 		(at 563.88 210.82 180)
 		(effects
 			(font
@@ -51217,7 +50253,7 @@
 		)
 		(uuid "8ae393d1-ec72-41b2-ba34-73089896b75f")
 	)
-	(label "D-_B"
+	(label "DB-"
 		(at 326.39 110.49 180)
 		(effects
 			(font
@@ -52086,164 +51122,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 219.71 63.5 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "030c29c1-b550-46d6-8861-9fe20f07e6c6")
-		(property "Reference" "C27"
-			(at 221.742 65.786 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7uF"
-			(at 222.758 61.214 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 218.7448 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 219.71 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "f91f3c7b-8f03-44cf-9e07-41bcc7dc1589")
-		)
-		(pin "1"
-			(uuid "08d517d5-85e8-430d-a1b1-a5c6b448c05d")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C27")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 505.46 259.08 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "03462840-a591-4fec-953f-71f5b5c4b177")
-		(property "Reference" "C48"
-			(at 502.666 257.81 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1uF"
-			(at 509.27 257.81 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 505.46 259.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 505.46 259.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 505.46 259.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b11702fa-d1cf-43eb-b538-1462485d740a")
-		)
-		(pin "1"
-			(uuid "f2562cbf-8e18-4022-8998-51945789542c")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C48")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 401.32 95.25 90)
 		(unit 1)
@@ -52665,85 +51543,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 355.6 86.36 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "05ee6ef5-79f2-4c56-b321-14d9924ce002")
-		(property "Reference" "C46"
-			(at 357.632 88.646 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 358.648 84.074 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 354.6348 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 355.6 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 355.6 86.36 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5ec1f5d5-0565-425c-9bf0-e0d7b59238ef")
-		)
-		(pin "1"
-			(uuid "eef748d9-14dc-4c19-9f5e-de467cbf2352")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C46")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+5V")
 		(at 402.59 54.61 90)
 		(unit 1)
@@ -52896,83 +51695,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "C13")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 228.6 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "08004872-1f4c-4ce2-b665-1565b8b59128")
-		(property "Reference" "#PWR061"
-			(at 228.6 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 230.886 68.834 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 228.6 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 228.6 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "66781d3d-5b6c-41ae-a7f5-fe066e89aa47")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "#PWR061")
 					(unit 1)
 				)
 			)
@@ -53528,243 +52250,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "C93")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 232.41 85.09 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0d901f6d-4096-4550-a170-fd7b28dee624")
-		(property "Reference" "C30"
-			(at 233.68 87.376 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 235.458 82.804 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 231.4448 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 232.41 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 232.41 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "c2bac877-1b42-4888-bdd5-1126c07dc28e")
-		)
-		(pin "1"
-			(uuid "53f042b7-a75f-478e-9689-158c3fcf8d9c")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C30")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 341.63 88.9 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0dec8277-c60d-4b67-b2d1-1d7a94c1e65e")
-		(property "Reference" "C42"
-			(at 342.9 91.186 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 344.678 86.614 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 340.6648 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 341.63 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 341.63 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "031af9af-b691-4d6e-a3df-bc51ba2a7bed")
-		)
-		(pin "1"
-			(uuid "571cf8ea-a19d-46f9-ac21-863f5ad9ccb2")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C42")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 370.84 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "0f229b19-9d2e-469a-8878-bbf016c14f56")
-		(property "Reference" "C50"
-			(at 368.3 48.514 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 367.792 53.086 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 371.8052 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 370.84 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 370.84 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "9fdc9072-e634-42e6-8866-ac753f5cff4d")
-		)
-		(pin "1"
-			(uuid "fef31598-1a3b-40e2-b090-df9863cd21f2")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C50")
 					(unit 1)
 				)
 			)
@@ -54405,85 +52890,6 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 177.8 67.31 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "165f79f5-753c-43db-833f-b6c76fab0c65")
-		(property "Reference" "C12"
-			(at 180.086 69.596 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 180.848 65.024 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 176.8348 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 177.8 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 177.8 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "57ec7b70-f024-471f-9e4c-303476553cbb")
-		)
-		(pin "1"
-			(uuid "ade7f217-6e33-4972-8d72-75608b0f93ff")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
 		(at 160.02 43.18 0)
 		(unit 1)
 		(body_style 1)
@@ -54637,87 +53043,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "C105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 363.22 374.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "17db57e3-5521-4af9-8737-8a660f6614c7")
-		(property "Reference" "C107"
-			(at 364.74 373.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 364.74 375.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 363.22 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 363.22 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 363.22 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a79f4f4d-5bd2-48cc-83e7-29ad4ef935c0")
-		)
-		(pin "2"
-			(uuid "6be4e40b-afca-483a-9dfc-13c5b7fe8033")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C107")
 					(unit 1)
 				)
 			)
@@ -54883,85 +53208,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 166.37 85.09 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1bd8fa3b-acd4-4953-9795-24f86abf7b24")
-		(property "Reference" "C10"
-			(at 168.402 87.376 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 169.418 82.804 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 165.4048 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 166.37 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 166.37 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "edcdcdba-aa42-4440-b9b5-54b40c590519")
-		)
-		(pin "1"
-			(uuid "8d00dea8-7431-4734-8dda-5c3198bccbf7")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 147.32 66.04 270)
 		(unit 1)
@@ -55035,85 +53281,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR029")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 43.18 83.82 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1cdf02a6-1de7-4948-a739-0705825bda88")
-		(property "Reference" "C4"
-			(at 44.45 86.106 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 46.228 81.534 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 42.2148 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 43.18 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 43.18 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "60d092b1-9a54-4f5d-95a6-df30927079f5")
-		)
-		(pin "1"
-			(uuid "e2989816-19f6-464c-acdb-c1e271bd2117")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C4")
 					(unit 1)
 				)
 			)
@@ -55226,85 +53393,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 57.15 72.39 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1ea65573-f612-4292-be26-3d8e75063aa0")
-		(property "Reference" "C5"
-			(at 54.864 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1uF"
-			(at 60.198 73.66 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 60.96 71.4248 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 57.15 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 57.15 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "327db05d-9f4f-4403-8ac6-a733d45b32ee")
-		)
-		(pin "1"
-			(uuid "cf8cf2ef-4ee2-45d5-b0f8-0248bc1cfe53")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C5")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 530.86 313.69 90)
 		(unit 1)
@@ -55378,85 +53466,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR0105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 566.42 320.04 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "1f2aceaa-1869-466f-ad49-e65fca65dc9f")
-		(property "Reference" "C25"
-			(at 569.214 321.31 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 562.61 321.31 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 566.42 320.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 566.42 320.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 566.42 320.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "89417452-a44c-46c7-b2a9-95159b3787ff")
-		)
-		(pin "1"
-			(uuid "e2826aa0-30ce-4dcc-bee5-5f8e39bbdbb8")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C25")
 					(unit 1)
 				)
 			)
@@ -57206,87 +55215,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Small")
-		(at 462.28 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "2f5f6b0d-929c-41b2-b4e0-2facc3ae5dee")
-		(property "Reference" "C64"
-			(at 463.042 89.662 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 463.042 93.726 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 462.28 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 462.28 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 462.28 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "4bdbfdf0-7dde-410a-9953-639746b01c7a")
-		)
-		(pin "1"
-			(uuid "d30744de-6030-4d1d-8b92-37bd1333314d")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C64")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+1V8")
 		(at 344.17 82.55 270)
 		(unit 1)
@@ -57515,83 +55443,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR081")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 265.43 36.83 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "33664940-b14a-49c5-8988-54f1bf786300")
-		(property "Reference" "#PWR075"
-			(at 265.43 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 265.43 40.64 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 265.43 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 265.43 36.83 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f3ff064e-9744-4ce7-bc41-2dafd795ea37")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "#PWR075")
 					(unit 1)
 				)
 			)
@@ -58513,87 +56364,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "C123")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 378.46 374.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3c316d08-394e-454c-8742-075b4d9c1d7e")
-		(property "Reference" "C109"
-			(at 379.98 373.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 379.98 375.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 378.46 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 378.46 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 378.46 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5500fa76-11a2-4e04-a23a-61a7d26be158")
-		)
-		(pin "2"
-			(uuid "400c4428-b64e-4f2c-8661-ecbf092b5f98")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C109")
 					(unit 1)
 				)
 			)
@@ -59833,85 +57603,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 154.94 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "411f75c9-2801-4e9d-bfa7-6a1cfe6a33e8")
-		(property "Reference" "C14"
-			(at 152.908 40.894 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "22uF"
-			(at 152.4 45.466 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 155.9052 46.99 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 154.94 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 154.94 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "54bebdd2-ee52-4632-950a-6440f1d0aeff")
-		)
-		(pin "1"
-			(uuid "a34a56ba-7881-418a-aa19-4161785a971d")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 135.89 312.42 90)
 		(unit 1)
@@ -60154,7 +57845,7 @@
 	)
 	(symbol
 		(lib_id "power:+1V8")
-		(at 459.74 100.33 0)
+		(at 468.63 100.33 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -60165,7 +57856,7 @@
 		(fields_autoplaced yes)
 		(uuid "434378d9-b79e-439c-8e79-67e924d61b51")
 		(property "Reference" "#PWR0158"
-			(at 459.74 102.87 0)
+			(at 466.09 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60176,17 +57867,18 @@
 			)
 		)
 		(property "Value" "+1V8"
-			(at 459.74 96.52 0)
+			(at 472.44 100.3299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 459.74 100.33 0)
+			(at 468.63 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60197,7 +57889,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 459.74 100.33 0)
+			(at 468.63 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60208,7 +57900,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V8\""
-			(at 459.74 100.33 0)
+			(at 468.63 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -60702,85 +58394,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR0148")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 330.2 72.39 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "48af3893-5883-4f7b-aa17-c3356dd51bcd")
-		(property "Reference" "C40"
-			(at 333.502 71.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 326.39 71.12 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 326.39 73.3552 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 330.2 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 330.2 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "887a0826-f3de-4d3c-9c29-e4935f907750")
-		)
-		(pin "1"
-			(uuid "6d5f2d56-b44b-4790-8ea3-6aff25472eda")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C40")
 					(unit 1)
 				)
 			)
@@ -62414,85 +60027,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 245.11 85.09 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "51cd18c5-e112-48dd-a341-a4465a198a05")
-		(property "Reference" "C34"
-			(at 246.38 87.376 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1uF"
-			(at 247.142 83.058 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 244.1448 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 245.11 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 245.11 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "b8c7c589-5b5e-4878-8453-9dc37d55aca1")
-		)
-		(pin "1"
-			(uuid "81f6dc7a-3631-49a9-9637-0fc64b4a324b")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C34")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 54.61 68.58 90)
 		(unit 1)
@@ -64036,85 +61570,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 181.61 49.53 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "595f015e-80c3-4f8b-beee-5f7301004465")
-		(property "Reference" "C11"
-			(at 179.07 47.244 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 178.562 51.816 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 182.5752 53.34 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 181.61 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 181.61 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "469c1725-d828-4a0a-9ced-104a47024e29")
-		)
-		(pin "1"
-			(uuid "ee998e67-37a6-4579-8229-a86a58c1b152")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 226.06 394.97 0)
 		(unit 1)
@@ -64505,84 +61960,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR027")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 360.68 369.57 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5f543c52-c510-4294-a98a-b85dad0cf4e8")
-		(property "Reference" "#PWR0149"
-			(at 360.68 372.11 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 360.68 365.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 360.68 369.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 369.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 360.68 369.57 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b8dc7864-eeb1-4eed-bc58-28cae9d4319a")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "#PWR0149")
 					(unit 1)
 				)
 			)
@@ -65586,85 +62963,6 @@
 	)
 	(symbol
 		(lib_id "Device:C_Small")
-		(at 541.02 52.07 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6619e4ec-9c62-4498-8a83-ad60a4d8e803")
-		(property "Reference" "C56"
-			(at 538.48 53.086 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 544.83 53.594 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 541.02 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 541.02 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 541.02 52.07 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3c4da69d-9e97-4484-8b31-2b596fedc895")
-		)
-		(pin "2"
-			(uuid "5d52c170-cebe-411e-a31d-e2e248d9695d")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C56")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
 		(at 53.34 346.71 90)
 		(unit 1)
 		(body_style 1)
@@ -66310,164 +63608,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "J2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 39.37 62.23 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6d004e91-3517-4c25-8e7c-c7ceb83dc50c")
-		(property "Reference" "C3"
-			(at 40.64 64.516 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 42.418 59.944 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 38.4048 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 39.37 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 39.37 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "fecf8dbe-7279-4fc1-bb57-2945b9c5b05d")
-		)
-		(pin "1"
-			(uuid "56cbdd4b-bdd2-4267-bb9c-b911b2e41f19")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 525.78 320.04 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "6ef5b431-70f5-4df4-904d-a5942dce6e73")
-		(property "Reference" "C52"
-			(at 528.574 321.31 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 521.97 321.31 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 525.78 320.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 525.78 320.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 525.78 320.04 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "63757c5c-8ade-4255-ac94-3e336a95d0c7")
-		)
-		(pin "1"
-			(uuid "c896958b-c382-4993-88d6-4ae830346ca8")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C52")
 					(unit 1)
 				)
 			)
@@ -67802,85 +64942,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 246.38 73.66 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "71ddb129-528e-49e7-b8f8-0b7fabfe11a3")
-		(property "Reference" "C35"
-			(at 244.094 74.93 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1uF"
-			(at 249.428 74.93 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 250.19 72.6948 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 246.38 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 246.38 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "09613c86-49f0-46e3-8524-454518a13b52")
-		)
-		(pin "1"
-			(uuid "cdd9bd2d-1075-4933-8798-1f06d56ac564")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C35")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 571.5 313.69 90)
 		(unit 1)
@@ -68109,85 +65170,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR040")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 551.18 254 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "74c709e2-2bc2-4cfe-9f26-dc6614064663")
-		(property "Reference" "C23"
-			(at 548.386 252.73 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 554.99 252.73 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 551.18 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 551.18 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 551.18 254 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "854d9d70-4ce8-4395-9264-a843c2806656")
-		)
-		(pin "1"
-			(uuid "42476034-5231-41ae-8a63-6408312d4864")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C23")
 					(unit 1)
 				)
 			)
@@ -68899,87 +65881,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR0133")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 226.06 374.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7b1d897c-b2b6-466b-8eb7-2a48f37f89ab")
-		(property "Reference" "C91"
-			(at 227.58 373.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 227.58 375.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 226.06 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 226.06 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 226.06 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "62d076f1-60fd-4e84-a1bf-30cbde66acf1")
-		)
-		(pin "2"
-			(uuid "420e067f-6053-4038-810e-f6103cf968f0")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C91")
 					(unit 1)
 				)
 			)
@@ -70048,85 +66949,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR046")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 505.46 252.73 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7e0c5c5c-697b-41d3-be4a-43df8b800bf5")
-		(property "Reference" "C47"
-			(at 502.666 251.46 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 509.27 251.46 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 505.46 252.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 505.46 252.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 505.46 252.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "28ef03d8-9657-44a5-b407-92b3fee4bf02")
-		)
-		(pin "1"
-			(uuid "fe45aa28-bbf1-45ce-821d-4d5e4d1b2602")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C47")
 					(unit 1)
 				)
 			)
@@ -71254,85 +68076,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR089")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 350.52 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "865ac90b-00e5-4016-904a-03b7ab8194ef")
-		(property "Reference" "C45"
-			(at 352.044 68.834 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 353.822 73.406 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 351.4852 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 350.52 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 350.52 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5ae5b2f6-2c71-468a-8605-1f399fb00b71")
-		)
-		(pin "1"
-			(uuid "3195cdf8-5a9e-4ab6-bfd0-0bf418dbc029")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C45")
 					(unit 1)
 				)
 			)
@@ -72772,85 +69515,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 222.25 45.72 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "92600ddf-a9f0-46ad-9960-0ad97a48b688")
-		(property "Reference" "C28"
-			(at 220.98 43.434 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 218.948 48.006 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 223.2152 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 222.25 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 222.25 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "a0b74447-0711-4445-bd03-d48b10b5a638")
-		)
-		(pin "1"
-			(uuid "b303cbfa-dfdb-4dbe-a4f0-cc06ad3acca0")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 203.2 394.97 0)
 		(unit 1)
@@ -73245,168 +69909,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR098")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 386.08 374.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "94cd48e2-088d-4965-98c5-345a61af0836")
-		(property "Reference" "C110"
-			(at 387.6 373.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 387.6 375.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 386.08 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 386.08 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 386.08 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a421d288-7c27-4e6c-bb9b-0cb1f121b4ce")
-		)
-		(pin "2"
-			(uuid "42d121b9-af26-4da4-a412-59db88dd7151")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C110")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 233.68 374.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "94faf13d-d4ac-43d7-b6ed-4e67d374ccb9")
-		(property "Reference" "C92"
-			(at 235.2 373.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 235.2 375.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 233.68 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 233.68 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 233.68 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "55298615-3568-485d-a427-70cf8c69e12d")
-		)
-		(pin "2"
-			(uuid "5ec8f956-5c75-4875-b95a-c18112910388")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C92")
 					(unit 1)
 				)
 			)
@@ -74205,7 +70707,7 @@
 	)
 	(symbol
 		(lib_id "power:+3.3V")
-		(at 461.01 59.69 0)
+		(at 468.63 59.69 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -74216,7 +70718,7 @@
 		(fields_autoplaced yes)
 		(uuid "9dca2e7c-832d-4025-a87c-08c838822042")
 		(property "Reference" "#PWR0157"
-			(at 461.01 62.23 0)
+			(at 466.09 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74227,17 +70729,18 @@
 			)
 		)
 		(property "Value" "+3.3V"
-			(at 461.01 55.88 0)
+			(at 472.44 59.6899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.016 1.016)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" ""
-			(at 461.01 59.69 0)
+			(at 468.63 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74248,7 +70751,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 461.01 59.69 0)
+			(at 468.63 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74259,7 +70762,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3.3V\""
-			(at 461.01 59.69 0)
+			(at 468.63 59.69 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -74436,87 +70939,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "C150")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 532.13 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9f06da0a-bb9b-46cf-951d-d0e0f483becd")
-		(property "Reference" "C31"
-			(at 532.892 128.778 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 532.892 133.096 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 533.0952 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 532.13 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 532.13 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "bb683d77-f05d-4ad3-ac7f-f979c31c4be3")
-		)
-		(pin "2"
-			(uuid "ca247927-57b9-4009-a3aa-61eed136f108")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C31")
 					(unit 1)
 				)
 			)
@@ -76664,85 +73086,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 265.43 31.75 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a62bc19c-0f65-4f5c-977b-469f0d671aa4")
-		(property "Reference" "C36"
-			(at 267.716 34.036 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 268.478 29.464 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 264.4648 27.94 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 265.43 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 265.43 31.75 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "7e0beca8-5cc5-4d71-9192-613021182c26")
-		)
-		(pin "1"
-			(uuid "85dd5440-2a5c-4579-8535-618e34fb3ef7")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C36")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 274.32 77.47 0)
 		(unit 1)
@@ -76894,85 +73237,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR026")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 344.17 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a72b3e0b-aaf0-4149-87ce-72bfd07a1987")
-		(property "Reference" "C43"
-			(at 342.138 42.164 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "22uF"
-			(at 341.63 46.736 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 345.1352 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 344.17 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 344.17 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "5528e52b-946c-470f-845a-421fca2a2348")
-		)
-		(pin "1"
-			(uuid "b9fe155c-5c21-463e-ae21-966c1ae5f3d4")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C43")
 					(unit 1)
 				)
 			)
@@ -77789,85 +74053,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 367.03 68.58 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "aed83fc6-0e95-49aa-9f69-12fad0f88982")
-		(property "Reference" "C49"
-			(at 369.316 70.866 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 370.078 66.294 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 366.0648 64.77 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 367.03 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 367.03 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2ea67a3a-13a2-4874-b926-1a32a2148db2")
-		)
-		(pin "1"
-			(uuid "69eef40c-6d26-4cf4-a08b-3645967cd390")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C49")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Connector_Generic:Conn_01x04")
 		(at 568.96 93.98 0)
 		(unit 1)
@@ -78430,87 +74615,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR034")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 455.93 91.44 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b3ff19c7-5f79-45da-9757-4bd2612cd103")
-		(property "Reference" "C63"
-			(at 456.438 89.662 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22uF"
-			(at 456.184 93.472 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 455.93 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 455.93 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 455.93 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "da87d035-ccd3-41c5-b0ed-5e41bbe47908")
-		)
-		(pin "1"
-			(uuid "d5189b45-24ac-4c86-a011-0b74f5ead087")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C63")
 					(unit 1)
 				)
 			)
@@ -80018,85 +76122,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "C79")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 228.6 63.5 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c0468cfb-ca61-4c90-bcd5-f97dd90e4064")
-		(property "Reference" "C29"
-			(at 229.87 65.786 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 231.648 61.214 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 227.6348 59.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 228.6 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 228.6 63.5 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "77ec9854-17ae-4b47-99ff-ef0ae6a3bf4f")
-		)
-		(pin "1"
-			(uuid "a25abbbe-972a-4def-9717-a361a09271a8")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -82193,164 +78218,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 219.71 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d17e60f7-cd73-40cf-8107-a66f02d74bc0")
-		(property "Reference" "#PWR056"
-			(at 219.71 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 221.996 68.834 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 219.71 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 219.71 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 219.71 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "0cefea41-d8b1-47a5-936e-6b67e0ce1a7d")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "#PWR056")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 370.84 374.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d183e6d4-32b6-44e3-8cf8-b64b2bbf7403")
-		(property "Reference" "C108"
-			(at 372.36 373.63 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10uF"
-			(at 372.36 375.67 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 370.84 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 370.84 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 370.84 374.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3b4e23b5-4745-4398-aa70-5724534aec9d")
-		)
-		(pin "2"
-			(uuid "2126c66e-2df8-4b63-8d4a-d8d5c8ce853f")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C108")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 172.72 394.97 0)
 		(unit 1)
@@ -82830,83 +78697,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 236.22 73.66 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d601334d-556b-4261-b977-0e6b06f2ad44")
-		(property "Reference" "#PWR064"
-			(at 229.87 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 237.236 74.93 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 236.22 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 236.22 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 236.22 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8b037b1a-a869-45e9-a299-e6f3de338aa8")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "#PWR064")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 411.48 86.36 180)
 		(unit 1)
 		(body_style 1)
@@ -83137,85 +78927,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR063")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 55.88 83.82 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "d88170d0-ac47-45e7-a314-d28462846818")
-		(property "Reference" "C7"
-			(at 57.15 86.106 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1uF"
-			(at 57.912 81.788 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 54.9148 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 55.88 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 55.88 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "34283d5b-2ddb-4301-b33b-56886b2b1207")
-		)
-		(pin "1"
-			(uuid "7c5fb4a8-b295-44fe-8644-ffec63cb1d3f")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -83464,85 +79175,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 140.97 71.12 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "db269acf-1114-43bb-9877-a7be1c49dab8")
-		(property "Reference" "C17"
-			(at 144.272 69.85 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 137.16 69.85 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 137.16 72.0852 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 140.97 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 140.97 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "de961c16-6f42-4ce0-a6a1-15f01cbf263e")
-		)
-		(pin "1"
-			(uuid "3b26e560-f4fc-4f06-9fb5-0820f2e79b0c")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3.3V")
 		(at 57.15 203.2 270)
 		(unit 1)
@@ -83615,85 +79247,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR038")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 566.42 313.69 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dc4654ce-b8a7-42a4-917b-0d1d44270586")
-		(property "Reference" "C26"
-			(at 569.214 314.96 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1uF"
-			(at 562.61 314.96 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 566.42 313.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 566.42 313.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 566.42 313.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "436bc42c-ea3c-434a-ba59-d03cbea7a402")
-		)
-		(pin "1"
-			(uuid "9d7e3789-6c19-45eb-897c-b9366436a240")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -83930,162 +79483,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "R21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 541.02 48.26 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "df01744f-1d13-495a-848d-acba0bad7030")
-		(property "Reference" "C55"
-			(at 538.226 46.99 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "10uF"
-			(at 544.576 46.99 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 541.02 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 541.02 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 541.02 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3c4da69d-9e97-4484-8b31-2b596fedc896")
-		)
-		(pin "2"
-			(uuid "5d52c170-cebe-411e-a31d-e2e248d9695e")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C55")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 370.84 45.72 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "dfc54cb1-a700-4c84-9a3c-3f0f045da642")
-		(property "Reference" "#PWR097"
-			(at 370.84 39.37 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 368.554 45.466 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 370.84 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 370.84 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 370.84 45.72 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "71ca9082-7152-4596-8fd6-43b123fc9886")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "#PWR097")
 					(unit 1)
 				)
 			)
@@ -84441,164 +79838,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 76.2 30.48 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e3ca0ca6-6d27-4245-96b2-6bafff05fbf6")
-		(property "Reference" "C8"
-			(at 77.47 32.766 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 79.248 28.194 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 75.2348 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 76.2 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 76.2 30.48 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "8af3da8c-fe7c-4008-b520-568b2416318c")
-		)
-		(pin "1"
-			(uuid "add87cde-03db-447d-9b33-f1337086c5e7")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C8")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 33.02 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e4affebb-10f9-472f-9880-ec18a9de01a0")
-		(property "Reference" "C2"
-			(at 31.75 42.164 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 29.718 46.736 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 33.9852 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 33.02 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 33.02 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "16059e7c-c2b4-497d-9a3a-a88b72fa3ccd")
-		)
-		(pin "1"
-			(uuid "ed9e533b-010a-4067-805e-26809a428c6c")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C_Small")
 		(at 411.48 90.17 180)
 		(unit 1)
@@ -84907,85 +80146,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "#PWR028")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 551.18 260.35 90)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "e81b59c2-2626-4066-9d5a-2e37912316a1")
-		(property "Reference" "C24"
-			(at 548.386 259.08 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1uF"
-			(at 554.99 259.08 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 551.18 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 551.18 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 551.18 260.35 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2ecd275c-252e-4ade-bdf5-558496639093")
-		)
-		(pin "1"
-			(uuid "cbfc0c6e-442d-4f34-a64d-ea9682c1dbf3")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C24")
 					(unit 1)
 				)
 			)
@@ -86038,164 +81198,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 152.4 87.63 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f14535b1-9ef6-4fdb-8253-6b84c44f18f5")
-		(property "Reference" "C6"
-			(at 153.67 89.916 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 155.448 85.344 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 151.4348 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 152.4 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "599f7525-4895-45fd-9c2b-17b2de46fbc0")
-		)
-		(pin "1"
-			(uuid "020de8fa-165f-4268-8b03-bcd7f893a290")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C_Small")
-		(at 525.78 313.69 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f235ceae-6c9b-4473-9cba-efccb3dc6a6c")
-		(property "Reference" "C51"
-			(at 528.574 314.96 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "1uF"
-			(at 521.97 314.96 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 525.78 313.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 525.78 313.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor, small symbol"
-			(at 525.78 313.69 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e1e32e0d-e1ea-44e7-a5fd-5fbf7f256d25")
-		)
-		(pin "1"
-			(uuid "4ee9ae93-7391-40c6-9301-5cdfc7c0b128")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C51")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R_Small")
 		(at 237.49 120.65 180)
 		(unit 1)
@@ -86911,85 +81913,6 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
-		(at 30.48 62.23 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f576c86f-3575-4aa7-849d-d90ae11db8d4")
-		(property "Reference" "C18"
-			(at 32.512 64.516 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "4.7uF"
-			(at 33.528 59.944 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 29.5148 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 30.48 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 30.48 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "2c75c676-7fe5-4ff6-9101-f7085a23c4e1")
-		)
-		(pin "1"
-			(uuid "4b7b5aa8-07e1-4626-8e6b-f886a5b5d3fd")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 78.74 86.36 270)
 		(unit 1)
@@ -87142,84 +82065,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "C75")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 360.68 379.73 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f65721d6-73db-4f20-8179-5e1689bf3186")
-		(property "Reference" "#PWR0150"
-			(at 360.68 382.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 360.68 383.54 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.016 1.016)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 360.68 379.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 360.68 379.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\""
-			(at 360.68 379.73 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8cdb2990-3d1a-4597-a363-672a13ceab97")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "#PWR0150")
 					(unit 1)
 				)
 			)
@@ -87459,85 +82304,6 @@
 			(project "DualMCUServer"
 				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
 					(reference "C115")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 161.29 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "f9fd7f9e-7b51-4f49-b236-54f27e9bdf0d")
-		(property "Reference" "C9"
-			(at 162.814 67.564 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "100nF"
-			(at 164.592 72.136 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0201_0603Metric"
-			(at 162.2552 73.66 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 161.29 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 161.29 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e2756d2b-4b76-4be9-a31a-1ab70f0b1ae4")
-		)
-		(pin "1"
-			(uuid "4c84da73-1e4b-4a7f-896e-bc75c8f0b456")
-		)
-		(instances
-			(project "DualMCUServer"
-				(path "/c1d985fa-df13-477d-823d-88347fb8c74f"
-					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -88192,6 +82958,117 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 529.59 48.26) (xy 529.59 52.07)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "5b7d138f-637f-46fa-89ee-d4ba9becfaf5")
+	)
+	(wire
+		(pts
+			(xy 245.11 77.47) (xy 245.11 81.28)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "fcd0b719-3ff3-4351-9387-1af18a252429")
+	)
+	(wire
+		(pts
+			(xy 334.01 72.39) (xy 335.28 72.39)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "7399d39d-7056-41b4-9c6b-e32132165e64")
+	)
+	(wire
+		(pts
+			(xy 341.63 93.98) (xy 341.63 92.71)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "26999828-7e15-46e8-a850-0806444b5ad1")
+	)
+	(wire
+		(pts
+			(xy 355.6 82.55) (xy 355.6 80.01)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "d4a0d4a8-7c75-436d-82bc-5b335648fb13")
+	)
+	(wire
+		(pts
+			(xy 341.63 85.09) (xy 341.63 82.55)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "a3e05e5f-2049-4a24-945c-b7904a1766be")
+	)
+	(wire
+		(pts
+			(xy 350.52 66.04) (xy 350.52 67.31)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "6dd752e8-9117-47c1-9b92-b117da2c6c24")
+	)
+	(wire
+		(pts
+			(xy 350.52 74.93) (xy 350.52 77.47)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "795684e6-9332-4a17-957b-350b02dace73")
+	)
+	(wire
+		(pts
+			(xy 355.6 91.44) (xy 355.6 90.17)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "741ad4b0-7cdb-4f6e-a177-034fd81dcf1e")
+	)
+	(wire
+		(pts
+			(xy 245.11 90.17) (xy 245.11 88.9)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "11dfba3e-b2c5-4a2c-b3b0-870e797b44b8")
+	)
+	(wire
+		(pts
+			(xy 529.59 45.72) (xy 529.59 48.26)
+		)
+		(stroke
+			(width 0.0762)
+			(type default)
+		)
+		(uuid "677aaa39-f7fa-486a-854e-c308a431b864")
+	)
+
 	(sheet_instances
 		(path "/"
 			(page "1")
